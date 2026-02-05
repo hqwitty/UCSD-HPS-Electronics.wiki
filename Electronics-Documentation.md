@@ -8,4 +8,4 @@ Electrical:
 
 [Magnetic Switches](url)
 
-[Hall Effect Sensor Soldering](url)
+[Hall Effect Sensor Soldering](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Hall-Effect-Sensor-Soldering)
