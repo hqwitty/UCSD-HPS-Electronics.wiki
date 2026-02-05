@@ -4,7 +4,7 @@ Waterproofing:
 
 [Boxes](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Boxes)
 
-[Pressure Chamber](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Hall-Effect-Sensor-Soldering)
+[Pressure Chamber](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Pressure-Chamber-Components)
 
 Electrical:
 
