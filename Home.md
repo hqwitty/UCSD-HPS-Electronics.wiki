@@ -3,4 +3,4 @@ Welcome to the UCSD-HPS-Electronics wiki!
 Navigation:
 
 Documentation
-[Electronics](url) 
+[Electronics](Electronics Documentation) 
