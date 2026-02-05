@@ -7,3 +7,5 @@ Waterproofing:
 Electrical:
 
 [Magnetic Switches](url)
+
+[Hall Effect Sensor Soldering](url)
