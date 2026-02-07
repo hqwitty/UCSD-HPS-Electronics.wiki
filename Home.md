@@ -1,6 +1,9 @@
-Welcome to the UCSD-HPS-Electronics wiki!
+# UCSD-HPS-Electronics Wiki
 
-Navigation:
+Welcome to the official UCSD-HPS-Electronics wiki!  
 
-Documentation
-[Electronics](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Electronics-Documentation) 
+---
+
+## Navigation
+
+- [Electronics Documentation](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Electronics-Documentation)
