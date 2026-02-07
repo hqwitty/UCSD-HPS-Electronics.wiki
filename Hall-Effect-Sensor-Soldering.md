@@ -1,4 +1,61 @@
-![Linear Hall Effect Sensor Specs](https://github.com/user-attachments/assets/09b56a1c-11bb-44b3-a54f-ed88bf6ba862)
-![Soldered Hall Effect Sensor](https://github.com/user-attachments/assets/699d89bd-e8c7-4486-9849-56e9d2167d30)
+## Hall Effect Sensor
 
-With the flat part of the sensor facing you: left green, middle black, right red
+### Component Specifications
+- Linear Hall effect sensor  
+- Both sides are magnetically sensitive  
+- Round side exhibits higher sensitivity than flat side  
+
+Link to product: [A1302 Linear Hall Effect Sensors Chip](https://a.co/d/01TWotbW)
+
+<img width="673" height="448" alt="Hall Effect Orientation" src="https://github.com/user-attachments/assets/d00cdb9a-e75d-4d18-bc9c-46259b988a68" />
+
+---
+
+### Pinout (Flat Face Toward You)
+
+| Pin Position | Wire Color | Function |
+|-------------|------------|----------|
+| Left        | Green      | Signal   |
+| Middle      | Black      | Ground   |
+| Right       | Red        | VCC      |
+
+<img width="673" height="448" alt="Soldered Hall Effect Sensor" src="https://github.com/user-attachments/assets/699d89bd-e8c7-4486-9849-56e9d2167d30" />
+
+---
+
+### Storage:
+
+<img width="673" height="448" alt="Linear Hall Effect Sensor Specs" src="https://github.com/user-attachments/assets/09b56a1c-11bb-44b3-a54f-ed88bf6ba862" />
+
+---
+
+### Example Arduino Code
+
+
+```const int hallPin = A0;
+const int LEDPin = 2;
+
+const int center = 125;
+
+void setup() {
+  Serial.begin(9600);
+  pinMode(LEDPin, OUTPUT);
+}
+
+void loop() {
+  int raw = analogRead(hallPin) >> 2;
+  int val = raw - center;
+
+  val = constrain(val * 100 / 125, -100, 100);
+
+  Serial.println(val);
+
+  if (val>35){
+    digitalWrite(LEDPin,HIGH);
+    Serial.print("ON");
+  }else{digitalWrite(LEDPin,LOW);}
+
+  delay(50);
+}
+
+---
