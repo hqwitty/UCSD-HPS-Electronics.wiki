@@ -59,3 +59,11 @@ void loop() {
 }
 
 ---
+
+### Waterproofing
+
+Using two-part epoxy resin, fill a 'coffin' with the resin and leave overnight.
+
+![IMG_3872](https://github.com/user-attachments/assets/42032142-c03e-4931-9f52-dfa443a09a2d)
+![IMG_3878](https://github.com/user-attachments/assets/1b09a8ba-793c-4ba7-a1f3-8f798af9694b)
+
