@@ -13,9 +13,9 @@ Product Link: https://a.co/d/0dtU4ycA
 
 ### Images
 
-<img width="673" height="448" alt="SP13 Connector" src="https://github.com/user-attachments/assets/7225f476-3077-4332-aeab-002e48b505d7" />
+<img width="400"  alt="SP13 Connector" src="https://github.com/user-attachments/assets/7225f476-3077-4332-aeab-002e48b505d7" />
 
-<img width="673" height="448" alt="SP13 Connector Flange" src="https://github.com/user-attachments/assets/242440c7-8b07-45c9-ad0e-0fb594ffabf9" />
+<img width="400"  alt="SP13 Connector Flange" src="https://github.com/user-attachments/assets/242440c7-8b07-45c9-ad0e-0fb594ffabf9" />
 
 ---
 
