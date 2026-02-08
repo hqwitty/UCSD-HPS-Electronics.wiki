@@ -18,7 +18,7 @@ This page documents the boxes used for the UCSD-HPS electronics setup, including
 - 
 
 ### CAD File Download
-[Download LCD Box CAD](path/to/lcd_box_cad_file.step)
+[Download LCD Box CAD](https://www.polycase.com/ml-48f)
 
 ---
 
@@ -36,7 +36,7 @@ This page documents the boxes used for the UCSD-HPS electronics setup, including
 - 
 
 ### CAD File Download
-[Download Main Component Box CAD](path/to/main_box_cad_file.step)
+[Download Main Component Box CAD](https://www.polycase.com/ml-47f)
 
 ---
 
@@ -54,4 +54,4 @@ This page documents the boxes used for the UCSD-HPS electronics setup, including
 - 
 
 ### CAD File Download
-[Download Cable Connection Box CAD](path/to/cable_box_cad_file.step)
+[Download Cable Connection Box CAD](https://www.polycase.com/ml-45f)
