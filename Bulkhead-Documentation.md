@@ -21,7 +21,7 @@ Product Link: https://a.co/d/0dtU4ycA
 
 ### Bulkhead Specifications
 
-<img width="673" height="448" alt="SP13 Bulkhead Specs" src="https://github.com/user-attachments/assets/f1208d1e-e8ef-45c9-9f03-9fe8f1d21b17" />
+<img width="673" alt="SP13 Bulkhead Specs" src="https://github.com/user-attachments/assets/f1208d1e-e8ef-45c9-9f03-9fe8f1d21b17" />
 
 ---
 
