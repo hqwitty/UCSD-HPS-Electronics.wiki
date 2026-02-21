@@ -8,5 +8,6 @@ DIY Pressure Chamber:
 
 [Pressure Pot Youtube Video](https://www.youtube.com/watch?v=CnzFyiInOZs)
 
+Pressure Levels by Depth:
 
-
+[PSI Requirements](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Pressure-Chamber-PSI-Requirements)
