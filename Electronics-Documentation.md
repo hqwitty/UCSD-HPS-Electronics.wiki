@@ -11,3 +11,5 @@ Electrical:
 [Magnetic Switches](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Magnetic-Switches)
 
 [Hall Effect Sensor](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Hall-Effect-Sensor)
+
+[LCD Documentation](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/LCD-Documentation)
