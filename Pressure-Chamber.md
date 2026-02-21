@@ -32,7 +32,7 @@ This page documents pressure requirements, retail options, and the design of our
 ### Components
 
 - Home Depot 5 gal bucket  
-  Link: https://www.google.com/search?q=home+depot+bucket  
+  Link: https://www.homedepot.com/p/The-Home-Depot-5-Gallon-Orange-Homer-Bucket-05GLHD2/100087613
 
 - Home Depot lid with gasket  
   Link: https://www.homedepot.com/p/Argee-5-gal-White-Lid-with-Gasket-RG5502G/202881889  
