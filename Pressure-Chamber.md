@@ -6,7 +6,11 @@ This page documents pressure requirements, retail options, and the design of our
 
 ## Pressure Levels by Depth
 
-- [PSI Requirements](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Pressure-Chamber-PSI-Requirements)
+| Depth   | Pressure |
+| :------ | :--------|
+| 15 feet | 6.50 psi |
+| 20 feet | 8.66 psi |
+| 30 feet | 10.83 psi|
 
 ---
 
