@@ -4,7 +4,7 @@ Waterproofing:
 
 [Boxes](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Boxes)
 
-[Pressure Chamber](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Pressure-Chamber-Components)
+[Pressure Chamber](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Pressure-Chamber)
 
 Electrical:
 
