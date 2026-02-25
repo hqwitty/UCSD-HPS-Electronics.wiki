@@ -161,18 +161,34 @@ Product Link: https://a.co/d/039xJJgL
 
 Step bit, nice finish.
 
-# Permanent installation
-Image of a mixed batch of two part epoxy resin in a small plastic cup.
-<img width="250" alt="IMG_4146" src="https://github.com/user-attachments/assets/d0a66f02-2a6a-49c0-a367-e9ef0fa61deb" />
+# Permanent Installation
 
-Image of taped off bulkheads after applying resin. 
-<img width="250" alt="IMG_4147" src="https://github.com/user-attachments/assets/4cd13c43-8d0c-4f3e-ba12-8a72708add98" />
-<img width="250" alt="IMG_4148" src="https://github.com/user-attachments/assets/486d64be-efa2-477a-a144-7a3774c42d14" />
-<img width="250" alt="IMG_4149" src="https://github.com/user-attachments/assets/bd7947cc-541b-449b-9eb3-3af751f1886e" />
-<img width="250" alt="IMG_4150" src="https://github.com/user-attachments/assets/02286207-af89-4481-9681-62961c6a4c15" />
-<img width="250" alt="IMG_4151" src="https://github.com/user-attachments/assets/be305d72-44a2-4842-8691-3a6d2d800e5d" />
-<img width="250" alt="IMG_4152" src="https://github.com/user-attachments/assets/fac32f4b-b578-4d4e-93a4-29abfc1b09e0" />
-<img width="250" alt="IMG_4153" src="https://github.com/user-attachments/assets/1a9b7714-1c54-45fc-a7ff-4c5f1db8d9e4" />
-You can see excess resin squeezed out between the bulkhead and the box.
+### Mixing Epoxy
+
+<img width="250" alt="IMG_4146" src="https://github.com/user-attachments/assets/d0a66f02-2a6a-49c0-a367-e9ef0fa61deb" />  
+
+*Mixed batch of two-part epoxy resin in a small plastic cup*  
+
+---
+
+### Applying Epoxy to Bulkheads
+
+<img width="250" alt="IMG_4147" src="https://github.com/user-attachments/assets/4cd13c43-8d0c-4f3e-ba12-8a72708add98" />  
+
+<img width="250" alt="IMG_4148" src="https://github.com/user-attachments/assets/486d64be-efa2-477a-a144-7a3774c42d14" />  
+
+<img width="250" alt="IMG_4149" src="https://github.com/user-attachments/assets/bd7947cc-541b-449b-9eb3-3af751f1886e" />  
+
+<img width="250" alt="IMG_4150" src="https://github.com/user-attachments/assets/02286207-af89-4481-9681-62961c6a4c15" />  
+
+<img width="250" alt="IMG_4151" src="https://github.com/user-attachments/assets/be305d72-44a2-4842-8691-3a6d2d800e5d" />  
+
+<img width="250" alt="IMG_4152" src="https://github.com/user-attachments/assets/fac32f4b-b578-4d4e-93a4-29abfc1b09e0" />  
+
+<img width="250" alt="IMG_4153" src="https://github.com/user-attachments/assets/1a9b7714-1c54-45fc-a7ff-4c5f1db8d9e4" />  
+
+*Excess resin visible squeezed out between the bulkhead and the box*  
+
+---
 
 Waterproofing results to be updated.
