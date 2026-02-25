@@ -119,17 +119,21 @@ Image of step bit which is used to expand a hole of 1/2 inch or more
 <img width="250" alt="IMG_4106" src="https://github.com/user-attachments/assets/4f44a75b-073c-4c35-a4a9-7083b2e3efb2" />
 This bit was easier to use (probably less dull), the steps seem longer, so use this bit whenever possible. See the below diagram for why longer steps are better.
 <img width="529" height="296" alt="image" src="https://github.com/user-attachments/assets/fb80f865-69f0-4544-89bf-0bcf5adf5422" />
+<img width="575" height="248" alt="image" src="https://github.com/user-attachments/assets/0f11e09b-e97d-4c9d-93ef-15296ae628de" />
 
 
 
-
+Image of hole drilled with step drill vs hole drilled using forstner bit
 <img width="250" alt="IMG_4107" src="https://github.com/user-attachments/assets/93a40ed1-ccfc-411d-86af-5e368eebdffe" />
 <img width="250" alt="IMG_4108" src="https://github.com/user-attachments/assets/c54cecfd-5c82-4754-bbd5-4ddde6b7d4cd" />
+Left hole - Step bit
+Right hole - Forstner
 <img width="250" alt="IMG_4109" src="https://github.com/user-attachments/assets/f654631f-e0c9-4a3d-8a8f-8dab977b5d85" />
+Outside finish seems smoother on the outside at least.
 <img width="250" alt="IMG_4110" src="https://github.com/user-attachments/assets/dc2df3d9-7ef6-4d1d-b67b-9d29c18b510f" />
+This is te forstner hole finish, jaged edges and uneven diameter.
 <img width="250" alt="IMG_4111" src="https://github.com/user-attachments/assets/4837c54c-9002-4c9b-9f67-377e449b9eb1" />
 <img width="250" alt="IMG_4113" src="https://github.com/user-attachments/assets/83a61827-5b72-4a3b-98f0-534f0da5335a" />
-
 
 # Permanent installation
 <img width="250" alt="IMG_4146" src="https://github.com/user-attachments/assets/d0a66f02-2a6a-49c0-a367-e9ef0fa61deb" />
