@@ -93,48 +93,63 @@ Product Link: https://a.co/d/039xJJgL
 
 # Drilling Holes
 
-Image of using the drill press. 
+### Using the Drill Press
+
 <img width="250" alt="IMG_4097" src="https://github.com/user-attachments/assets/1eb67990-17ea-4cf2-b279-668faf70efce" />
 <img width="250" alt="IMG_4098" src="https://github.com/user-attachments/assets/3cd08c1c-6d0f-4de6-acda-4069b5f50614" />
-Using a vice, and thin pieces of wood between the vice and the box. Also use clamps to clamp down the vice onto the platform of the drill press. So far I've been doing a drill press speed of ~700. Research on ideal speeds should be tested.
-The DIB wood shop drill press is the one in the image.
 
-Images of step bit being used in the drill press.
+- Use a vice with thin wood pieces between the vice and the box.  
+- Clamp the vice to the drill press platform.  
+- Drill press speed: ~700 RPM (research ideal speeds).  
+- Drill press shown: DIB wood shop drill press.
+
+<img width="250" alt="IMG_4113" src="https://github.com/user-attachments/assets/83a61827-5b72-4b3b-98f0-534f0da5335a" />
+
+---
+
+### Step Bit Usage
+
 <img width="250" alt="IMG_4099" src="https://github.com/user-attachments/assets/43760f68-c647-4b06-ab85-b98a2e103c68" />
 <img width="250" alt="IMG_4100" src="https://github.com/user-attachments/assets/70bd9e55-f589-4e68-89ec-1c3e1dafced4" />
 <img width="250" alt="IMG_4101" src="https://github.com/user-attachments/assets/cc388d77-11a5-4ed0-9e60-f69989ee0a2b" />
 <img width="250" alt="IMG_4102" src="https://github.com/user-attachments/assets/747ae988-ad4e-4626-b791-0655ed1ecd70" />
-This drill bit is called a step bit. 
-Some can be used to start holes, others must be used on a hole which has already been drilled to expand the hole. 
-Some of the drill bits at the DIB are dull, they make a lot of heat and melt the plastic. Don't force the hole, you don't need to make it in one shot.
 
-Image of step drill that can be used to start a hole
+- Step bits can start holes or enlarge existing holes.  
+- Some bits are dull—generate heat, melt plastic.  
+- Drill slowly, do not force the hole.
+
 <img width="250" alt="IMG_4103" src="https://github.com/user-attachments/assets/1f0a2253-5564-4879-8a7e-06a2d2d3b62d" />
 <img width="250" alt="IMG_4104" src="https://github.com/user-attachments/assets/d58b1450-af6a-4f58-9e9a-3ac21abc70fa" />
-This bit was a bit dull, it can be found in the top drawer of the drawer next to the drill press in the DIB metal shop.
-Important sizes: 1/2in, 9/16in, 13/16in
 
-Image of step bit which is used to expand a hole of 1/2 inch or more
+- Found in top drawer next to DIB metal shop drill press.  
+- Important sizes: 1/2 in, 9/16 in, 13/16 in.
+
 <img width="250" alt="IMG_4105" src="https://github.com/user-attachments/assets/97b00182-ad97-4b9f-b8f1-f3a2bfb3a6bd" />
 <img width="250" alt="IMG_4106" src="https://github.com/user-attachments/assets/4f44a75b-073c-4c35-a4a9-7083b2e3efb2" />
-This bit was easier to use (probably less dull), the steps seem longer, so use this bit whenever possible. See the below diagram for why longer steps are better.
-<img width="529" height="296" alt="image" src="https://github.com/user-attachments/assets/fb80f865-69f0-4544-89bf-0bcf5adf5422" />
-<img width="575" height="248" alt="image" src="https://github.com/user-attachments/assets/0f11e09b-e97d-4c9d-93ef-15296ae628de" />
 
+- Easier to use; longer steps reduce force needed.  
 
+<img width="529" height="296" alt="Step bit diagram" src="https://github.com/user-attachments/assets/fb80f865-69f0-4544-89bf-0bcf5adf5422" />
+<img width="575" height="248" alt="Step bit diagram closeup" src="https://github.com/user-attachments/assets/0f11e09b-e97d-4c9d-93ef-15296ae628de" />
 
-Image of hole drilled with step drill vs hole drilled using forstner bit
+---
+
+### Comparing Hole Types
+
 <img width="250" alt="IMG_4107" src="https://github.com/user-attachments/assets/93a40ed1-ccfc-411d-86af-5e368eebdffe" />
 <img width="250" alt="IMG_4108" src="https://github.com/user-attachments/assets/c54cecfd-5c82-4754-bbd5-4ddde6b7d4cd" />
-Left hole - Step bit
-Right hole - Forstner
-<img width="250" alt="IMG_4109" src="https://github.com/user-attachments/assets/f654631f-e0c9-4a3d-8a8f-8dab977b5d85" />
-Outside finish seems smoother on the outside at least.
-<img width="250" alt="IMG_4110" src="https://github.com/user-attachments/assets/dc2df3d9-7ef6-4d1d-b67b-9d29c18b510f" />
-This is te forstner hole finish, jaged edges and uneven diameter.
-<img width="250" alt="IMG_4111" src="https://github.com/user-attachments/assets/4837c54c-9002-4c9b-9f67-377e449b9eb1" />
-<img width="250" alt="IMG_4113" src="https://github.com/user-attachments/assets/83a61827-5b72-4a3b-98f0-534f0da5335a" />
 
+- Left: Step bit hole  
+- Right: Forstner bit hole
+
+<img width="250" alt="IMG_4109" src="https://github.com/user-attachments/assets/f654631f-e0c9-4a3d-8a8f-8dab977b5d85" />
+- Step drill: smoother outer finish
+
+<img width="250" alt="IMG_4110" src="https://github.com/user-attachments/assets/dc2df3d9-7ef6-4d1d-b67b-9d29c18b510f" />
+- Forstner: jagged edges, uneven diameter
+
+<img width="250" alt="IMG_4111" src="https://github.com/user-attachments/assets/4837c54c-9002-4c9b-9f67-377e449b9eb1" />
+- Forstner hole on LCD box: clean finish, no hiccups
 # Permanent installation
 <img width="250" alt="IMG_4146" src="https://github.com/user-attachments/assets/d0a66f02-2a6a-49c0-a367-e9ef0fa61deb" />
 <img width="250" alt="IMG_4147" src="https://github.com/user-attachments/assets/4cd13c43-8d0c-4f3e-ba12-8a72708add98" />
