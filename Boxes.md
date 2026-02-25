@@ -1,3 +1,5 @@
+<img width="498" height="283" alt="image" src="https://github.com/user-attachments/assets/15e6e08f-d539-4082-a7a1-468493986300" />
+
 # UCSD-HPS-Electronics Enclosures
 
 This page documents the boxes used for the UCSD-HPS electronics setup, including contents, placement, outgoing connections, and CAD file downloads.
