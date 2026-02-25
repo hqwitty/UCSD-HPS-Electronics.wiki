@@ -95,57 +95,64 @@ Product Link: https://a.co/d/039xJJgL
 
 ### Drill Press Setup
 
-<img width="250" alt="IMG_4097" src="https://github.com/user-attachments/assets/1eb67990-17ea-4cf2-b279-668faf70efce" />
-<img width="250" alt="IMG_4098" src="https://github.com/user-attachments/assets/3cd08c1c-6d0f-4de6-acda-4069b5f50614" />
+<img width="250" alt="IMG_4097" src="https://github.com/user-attachments/assets/1eb67990-17ea-4cf2-b279-668faf70efce" />  
+
+<img width="250" alt="IMG_4098" src="https://github.com/user-attachments/assets/3cd08c1c-6d0f-4de6-acda-4069b5f50614" />  
 
 - Use a vice with thin pieces of wood between the vice and the box.  
 - Clamp the vice to the drill press platform.  
 - Recommended drill press speed ~700 RPM (verify ideal speed experimentally).  
-- Drill press shown: DIB wood shop model.
+- Drill press shown: DIB wood shop model.  
 
 <img width="250" alt="IMG_4113" src="https://github.com/user-attachments/assets/83a61827-5b72-4a3b-98f0-534f0da5335a" />  
-*Wooden pieces used in the process*
+*Wooden pieces used in the process*  
 
 ---
 
 ### Step Bit Usage
 
-<img width="250" alt="IMG_4099" src="https://github.com/user-attachments/assets/43760f68-c647-4b06-ab85-b98a2e103c68" />
-<img width="250" alt="IMG_4100" src="https://github.com/user-attachments/assets/70bd9e55-f589-4e68-89ec-1c3e1dafced4" />
-<img width="250" alt="IMG_4101" src="https://github.com/user-attachments/assets/cc388d77-11a5-4ed0-9e60-f69989ee0a2b" />
-<img width="250" alt="IMG_4102" src="https://github.com/user-attachments/assets/747ae988-ad4e-4626-b791-0655ed1ecd70" />
+<img width="250" alt="IMG_4099" src="https://github.com/user-attachments/assets/43760f68-c647-4b06-ab85-b98a2e103c68" />  
+
+<img width="250" alt="IMG_4100" src="https://github.com/user-attachments/assets/70bd9e55-f589-4e68-89ec-1c3e1dafced4" />  
+
+<img width="250" alt="IMG_4101" src="https://github.com/user-attachments/assets/cc388d77-11a5-4ed0-9e60-f69989ee0a2b" />  
+
+<img width="250" alt="IMG_4102" src="https://github.com/user-attachments/assets/747ae988-ad4e-4626-b791-0655ed1ecd70" />  
 
 - Step bits can start or expand holes.  
-- Some DIB step bits are dull; avoid forcing holes to prevent melting plastic.
+- Some DIB step bits are dull; avoid forcing holes to prevent melting plastic.  
 
-<img width="250" alt="IMG_4103" src="https://github.com/user-attachments/assets/1f0a2253-5564-4879-8a7e-06a2d2d3b62d" />
-<img width="250" alt="IMG_4104" src="https://github.com/user-attachments/assets/d58b1450-af6a-4f58-9e9a-3ac21abc70fa" />
-*Step bit used to start holes. Found in the top drawer next to drill press in DIB metal shop. Important sizes: 1/2", 9/16", 13/16".*
+<img width="250" alt="IMG_4103" src="https://github.com/user-attachments/assets/1f0a2253-5564-4879-8a7e-06a2d2d3b62d" />  
 
-<img width="250" alt="IMG_4105" src="https://github.com/user-attachments/assets/97b00182-ad97-4b9f-b8f1-f3a2bfb3a6bd" />
-<img width="250" alt="IMG_4106" src="https://github.com/user-attachments/assets/4f44a75b-073c-4c35-a4a9-7083b2e3efb2" />
-*Step bit for expanding holes ≥1/2". Longer steps produce smoother results.*
+<img width="250" alt="IMG_4104" src="https://github.com/user-attachments/assets/d58b1450-af6a-4f58-9e9a-3ac21abc70fa" />  
+*Step bit used to start holes. Found in the top drawer next to drill press in DIB metal shop. Important sizes: 1/2", 9/16", 13/16".*  
 
-<img width="529" height="296" alt="Step drill diagram" src="https://github.com/user-attachments/assets/fb80f865-69f0-4544-89bf-0bcf5adf5422" />
-<img width="575" height="248" alt="Step drill diagram 2" src="https://github.com/user-attachments/assets/0f11e09b-e97d-4c9d-93ef-15296ae628de" />
+<img width="250" alt="IMG_4105" src="https://github.com/user-attachments/assets/97b00182-ad97-4b9f-b8f1-f3a2bfb3a6bd" />  
+
+<img width="250" alt="IMG_4106" src="https://github.com/user-attachments/assets/4f44a75b-073c-4c35-a4a9-7083b2e3efb2" />  
+*Step bit for expanding holes ≥1/2". Longer steps produce smoother results.*  
+
+<img width="529" height="296" alt="Step drill diagram" src="https://github.com/user-attachments/assets/fb80f865-69f0-4544-89bf-0bcf5adf5422" />  
+
+<img width="575" height="248" alt="Step drill diagram 2" src="https://github.com/user-attachments/assets/0f11e09b-e97d-4c9d-93ef-15296ae628de" />  
 
 ---
 
 ### Step Bit vs Forstner Bit
 
-<img width="250" alt="IMG_4107" src="https://github.com/user-attachments/assets/93a40ed1-ccfc-411d-86af-5e368eebdffe" />
-<img width="250" alt="IMG_4108" src="https://github.com/user-attachments/assets/c54cecfd-5c82-4754-bbd5-4ddde6b7d4cd" />
-*Left: Step bit, Right: Forstner bit*
+<img width="250" alt="IMG_4107" src="https://github.com/user-attachments/assets/93a40ed1-ccfc-411d-86af-5e368eebdffe" />  
 
-<img width="250" alt="IMG_4109" src="https://github.com/user-attachments/assets/f654631f-e0c9-4a3d-8a8f-8dab977b5d85" />
-*Step drill hole — smoother outside finish*
+<img width="250" alt="IMG_4108" src="https://github.com/user-attachments/assets/c54cecfd-5c82-4754-bbd5-4ddde6b7d4cd" />  
+*Left: Step bit, Right: Forstner bit*  
 
-<img width="250" alt="IMG_4110" src="https://github.com/user-attachments/assets/dc2df3d9-7ef6-4d1d-b67b-9d29c18b510f" />
-*Forstner bit hole — jagged edges, uneven diameter*
+<img width="250" alt="IMG_4109" src="https://github.com/user-attachments/assets/f654631f-e0c9-4a3d-8a8f-8dab977b5d85" />  
+*Step drill hole — smoother outside finish*  
 
-<img width="250" alt="IMG_4111" src="https://github.com/user-attachments/assets/4837c54c-9002-4c9b-9f67-377e449b9eb1" />
-*Forstner hole on LCD box — uneven finish, not recommended*
+<img width="250" alt="IMG_4110" src="https://github.com/user-attachments/assets/dc2df3d9-7ef6-4d1d-b67b-9d29c18b510f" />  
+*Forstner bit hole — jagged edges, uneven diameter*  
 
+<img width="250" alt="IMG_4111" src="https://github.com/user-attachments/assets/4837c54c-9002-4c9b-9f67-377e449b9eb1" />  
+*Forstner hole on LCD box — uneven finish, not recommended*  
 
 
 # Permanent installation
