@@ -20,5 +20,8 @@ Driver configuration Arduino, pin layout:
  5V | VIN
  Gnd | Gnd
 
-
-
+<img width="250" alt="IMG_4087" src="https://github.com/user-attachments/assets/702a202c-d585-44a3-af59-b09bb15f6cec" />
+<img width="250" alt="IMG_4137" src="https://github.com/user-attachments/assets/18300c4a-bb8d-4f09-be58-eff7ac763a25" />
+<img width="250" alt="IMG_4138" src="https://github.com/user-attachments/assets/ad01a1fb-8d8f-4e8d-a430-22ab9dc61d1d" />
+<img width="250" alt="IMG_4154" src="https://github.com/user-attachments/assets/0bf8295e-90cf-41da-a866-69c67d27f69b" />
+<img width="250" alt="IMG_4088" src="https://github.com/user-attachments/assets/ddd2240c-f6b5-4bf7-ba32-a189ff97c8f1" />
