@@ -92,16 +92,37 @@ Product Link: https://a.co/d/039xJJgL
 
 
 # Drilling Holes
+
+Image of using the drill press. 
 <img width="250" alt="IMG_4097" src="https://github.com/user-attachments/assets/1eb67990-17ea-4cf2-b279-668faf70efce" />
 <img width="250" alt="IMG_4098" src="https://github.com/user-attachments/assets/3cd08c1c-6d0f-4de6-acda-4069b5f50614" />
+Using a vice, and thin pieces of wood between the vice and the box. Also use clamps to clamp down the vice onto the platform of the drill press. So far I've been doing a drill press speed of ~700. Research on ideal speeds should be tested.
+The DIB wood shop drill press is the one in the image.
+
+Images of step bit being used in the drill press.
 <img width="250" alt="IMG_4099" src="https://github.com/user-attachments/assets/43760f68-c647-4b06-ab85-b98a2e103c68" />
 <img width="250" alt="IMG_4100" src="https://github.com/user-attachments/assets/70bd9e55-f589-4e68-89ec-1c3e1dafced4" />
 <img width="250" alt="IMG_4101" src="https://github.com/user-attachments/assets/cc388d77-11a5-4ed0-9e60-f69989ee0a2b" />
 <img width="250" alt="IMG_4102" src="https://github.com/user-attachments/assets/747ae988-ad4e-4626-b791-0655ed1ecd70" />
+This drill bit is called a step bit. 
+Some can be used to start holes, others must be used on a hole which has already been drilled to expand the hole. 
+Some of the drill bits at the DIB are dull, they make a lot of heat and melt the plastic. Don't force the hole, you don't need to make it in one shot.
+
+Image of step drill that can be used to start a hole
 <img width="250" alt="IMG_4103" src="https://github.com/user-attachments/assets/1f0a2253-5564-4879-8a7e-06a2d2d3b62d" />
 <img width="250" alt="IMG_4104" src="https://github.com/user-attachments/assets/d58b1450-af6a-4f58-9e9a-3ac21abc70fa" />
+This bit was a bit dull, it can be found in the top drawer of the drawer next to the drill press in the DIB metal shop.
+Important sizes: 1/2in, 9/16in, 13/16in
+
+Image of step bit which is used to expand a hole of 1/2 inch or more
 <img width="250" alt="IMG_4105" src="https://github.com/user-attachments/assets/97b00182-ad97-4b9f-b8f1-f3a2bfb3a6bd" />
 <img width="250" alt="IMG_4106" src="https://github.com/user-attachments/assets/4f44a75b-073c-4c35-a4a9-7083b2e3efb2" />
+This bit was easier to use (probably less dull), the steps seem longer, so use this bit whenever possible. See the below diagram for why longer steps are better.
+<img width="529" height="296" alt="image" src="https://github.com/user-attachments/assets/fb80f865-69f0-4544-89bf-0bcf5adf5422" />
+
+
+
+
 <img width="250" alt="IMG_4107" src="https://github.com/user-attachments/assets/93a40ed1-ccfc-411d-86af-5e368eebdffe" />
 <img width="250" alt="IMG_4108" src="https://github.com/user-attachments/assets/c54cecfd-5c82-4754-bbd5-4ddde6b7d4cd" />
 <img width="250" alt="IMG_4109" src="https://github.com/user-attachments/assets/f654631f-e0c9-4a3d-8a8f-8dab977b5d85" />
