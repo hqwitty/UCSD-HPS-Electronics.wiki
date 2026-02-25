@@ -159,7 +159,8 @@ Product Link: https://a.co/d/039xJJgL
 
 <img width="250" alt="IMG_4111" src="https://github.com/user-attachments/assets/4837c54c-9002-4c9b-9f67-377e449b9eb1" />  
 
-*Forstner hole on LCD box — uneven finish, not recommended*  
+Step bit, nice finish.
+
 # Permanent installation
 <img width="250" alt="IMG_4146" src="https://github.com/user-attachments/assets/d0a66f02-2a6a-49c0-a367-e9ef0fa61deb" />
 <img width="250" alt="IMG_4147" src="https://github.com/user-attachments/assets/4cd13c43-8d0c-4f3e-ba12-8a72708add98" />
