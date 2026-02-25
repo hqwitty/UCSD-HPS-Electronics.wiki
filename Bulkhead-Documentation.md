@@ -1,11 +1,29 @@
 
-<img width="244" height="211" alt="image" src="https://github.com/user-attachments/assets/f7637ef6-3878-45dd-a307-745608edffdc" />
+# General Notes on Cable Penetration
 
+### Previous Waterproofing Method (2025)
 
-<img width="475" height="212" alt="image" src="https://github.com/user-attachments/assets/2cedddbb-ccaf-4e23-af13-21dfd6b0d242" />
+<img width="244" height="211" alt="Previous waterproofing method" src="https://github.com/user-attachments/assets/f7637ef6-3878-45dd-a307-745608edffdc" />
 
-<img width="512" height="229" alt="image" src="https://github.com/user-attachments/assets/de1836ed-d955-435e-a8e4-4bb884201db7" />
+- Method did not hold under stress.  
+- Tugging or bending the cable near the bulkhead caused water leaks, especially at depth.
 
+### Diagram of Water Leak
+
+<img width="470" height="357" alt="Water leak diagram" src="https://github.com/user-attachments/assets/aad21074-0bf9-45f8-9b2a-cb1eff6f5fe7" />
+
+### CAD Diagram of Previous Bulkheads
+
+<img width="475" height="212" alt="Previous bulkhead CAD" src="https://github.com/user-attachments/assets/2cedddbb-ccaf-4e23-af13-21dfd6b0d242" />
+
+- Component cost: very low, only cents per piece.
+
+### CAD Diagram of Improved Bulkheads
+
+<img width="512" height="229" alt="Improved bulkhead CAD" src="https://github.com/user-attachments/assets/de1836ed-d955-435e-a8e4-4bb884201db7" />
+
+- Cost: ~$10 per bulkhead.  
+- Pins require purchasing corresponding wires in predetermined quantities.
 
 
 
