@@ -58,3 +58,32 @@ Product Link: https://a.co/d/039xJJgL
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/42347f6c-2cb0-4b97-8d76-8b750c48fcb7" />
 
+
+# Drilling Holes
+<img width="250" alt="IMG_4097" src="https://github.com/user-attachments/assets/1eb67990-17ea-4cf2-b279-668faf70efce" />
+<img width="250" alt="IMG_4098" src="https://github.com/user-attachments/assets/3cd08c1c-6d0f-4de6-acda-4069b5f50614" />
+<img width="250" alt="IMG_4099" src="https://github.com/user-attachments/assets/43760f68-c647-4b06-ab85-b98a2e103c68" />
+<img width="250" alt="IMG_4100" src="https://github.com/user-attachments/assets/70bd9e55-f589-4e68-89ec-1c3e1dafced4" />
+<img width="250" alt="IMG_4101" src="https://github.com/user-attachments/assets/cc388d77-11a5-4ed0-9e60-f69989ee0a2b" />
+<img width="250" alt="IMG_4102" src="https://github.com/user-attachments/assets/747ae988-ad4e-4626-b791-0655ed1ecd70" />
+<img width="250" alt="IMG_4103" src="https://github.com/user-attachments/assets/1f0a2253-5564-4879-8a7e-06a2d2d3b62d" />
+<img width="250" alt="IMG_4104" src="https://github.com/user-attachments/assets/d58b1450-af6a-4f58-9e9a-3ac21abc70fa" />
+<img width="250" alt="IMG_4105" src="https://github.com/user-attachments/assets/97b00182-ad97-4b9f-b8f1-f3a2bfb3a6bd" />
+<img width="250" alt="IMG_4106" src="https://github.com/user-attachments/assets/4f44a75b-073c-4c35-a4a9-7083b2e3efb2" />
+<img width="250" alt="IMG_4107" src="https://github.com/user-attachments/assets/93a40ed1-ccfc-411d-86af-5e368eebdffe" />
+<img width="250" alt="IMG_4108" src="https://github.com/user-attachments/assets/c54cecfd-5c82-4754-bbd5-4ddde6b7d4cd" />
+<img width="250" alt="IMG_4109" src="https://github.com/user-attachments/assets/f654631f-e0c9-4a3d-8a8f-8dab977b5d85" />
+<img width="250" alt="IMG_4110" src="https://github.com/user-attachments/assets/dc2df3d9-7ef6-4d1d-b67b-9d29c18b510f" />
+<img width="250" alt="IMG_4111" src="https://github.com/user-attachments/assets/4837c54c-9002-4c9b-9f67-377e449b9eb1" />
+<img width="250" alt="IMG_4113" src="https://github.com/user-attachments/assets/83a61827-5b72-4a3b-98f0-534f0da5335a" />
+
+
+# Permanent installation
+<img width="250" alt="IMG_4146" src="https://github.com/user-attachments/assets/d0a66f02-2a6a-49c0-a367-e9ef0fa61deb" />
+<img width="250" alt="IMG_4147" src="https://github.com/user-attachments/assets/4cd13c43-8d0c-4f3e-ba12-8a72708add98" />
+<img width="250" alt="IMG_4148" src="https://github.com/user-attachments/assets/486d64be-efa2-477a-a144-7a3774c42d14" />
+<img width="250" alt="IMG_4149" src="https://github.com/user-attachments/assets/bd7947cc-541b-449b-9eb3-3af751f1886e" />
+<img width="250" alt="IMG_4150" src="https://github.com/user-attachments/assets/02286207-af89-4481-9681-62961c6a4c15" />
+<img width="250" alt="IMG_4151" src="https://github.com/user-attachments/assets/be305d72-44a2-4842-8691-3a6d2d800e5d" />
+<img width="250" alt="IMG_4152" src="https://github.com/user-attachments/assets/fac32f4b-b578-4d4e-93a4-29abfc1b09e0" />
+<img width="250" alt="IMG_4153" src="https://github.com/user-attachments/assets/1a9b7714-1c54-45fc-a7ff-4c5f1db8d9e4" />
