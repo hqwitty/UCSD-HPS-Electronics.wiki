@@ -5,11 +5,11 @@
 - Maximum power of Arduino UNO R3 
 
 In ideal scenario batteries last for:
-A:
-B:
-C:
-D:
-E:
+### A:
+### B:
+### C:
+### D:
+### E:
 
 ---
 
