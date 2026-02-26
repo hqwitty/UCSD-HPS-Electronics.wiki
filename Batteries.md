@@ -8,7 +8,7 @@
 
 ### A
 
-<img width="500" height="275" alt="Battery A" src="https://github.com/user-attachments/assets/699d89bd-e8c7-4486-9849-56e9d2167d30" />
+<img width="500" height="275" alt="Battery A" src="" />
 
 Lasts for ____
 
@@ -20,7 +20,7 @@ Lasts for ____
 
 ### B:
 
-<img width="500" height="114" alt="Battery B" src="https://github.com/user-attachments/assets/58d6bb67-1eb8-4d67-b6d9-77846921da6c"/>
+<img width="500" height="384" alt="Battery B" src="https://github.com/user-attachments/assets/58d6bb67-1eb8-4d67-b6d9-77846921da6c"/>
 
 Lasts for ___
 
