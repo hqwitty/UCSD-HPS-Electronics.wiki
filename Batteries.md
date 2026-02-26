@@ -1,7 +1,7 @@
 ## Batteries
 
 ### Ampere and Voltage Levels
-- Higher mAh value means longer lasting
+- Higher mAh batteries are longer lasting
 - Voltage output is independent of ampere (current) level
 
 ---
@@ -38,7 +38,7 @@ Lasts for ___
 
 - 2000 mAh
 - 12V Output
-- Battery D is partially unresponsive
+- Battery D needs to be resoldered
 
 ---
 
