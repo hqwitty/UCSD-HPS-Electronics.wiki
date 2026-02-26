@@ -4,13 +4,18 @@
 - Higher mAh batteries are longer lasting
 - Maximum power of Arduino UNO R3 
 
+In ideal scenario batteries last for:
+A:
+B:
+C:
+D:
+E:
+
 ---
 
 ### A
 
 <img width="500" height="302" alt="Battery A" src="https://github.com/user-attachments/assets/8712ac68-a151-4b1f-a748-1e4cac8513d0" />
-
-Lasts for ____
 
 - 3000 mAh
 - 5V Output
@@ -20,8 +25,6 @@ Lasts for ____
 ### B:
 
 <img width="500" height="384" alt="Battery B" src="https://github.com/user-attachments/assets/58d6bb67-1eb8-4d67-b6d9-77846921da6c"/>
-
-Lasts for ___
 
 - 6700 mAh
 - 5V Output
@@ -33,8 +36,6 @@ Lasts for ___
 <img width="500" height="382" alt="Battery C" src="https://github.com/user-attachments/assets/313610f5-45af-434d-a592-da5c8344c7b2"/>
 <img width="500" height="397" alt="Battery D" src="https://github.com/user-attachments/assets/721fe40d-0a50-4b4d-8863-69480f0705a0"/>
 
-Lasts for ___
-
 - 2000 mAh
 - 12V Output
 - Battery D needs to be resoldered
@@ -44,8 +45,6 @@ Lasts for ___
 ### E:
 
 <img width="500" height="382" alt="Battery E" src="https://github.com/user-attachments/assets/8962a3ba-0cfb-4855-83e8-ad6c48771849"/>
-
-Lasts for ___
 
 - 2000 mAh
 - 6V Output
