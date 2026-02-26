@@ -14,7 +14,6 @@ Lasts for ____
 
 - 3000 mAh
 - 5V Output
-- Fits in ___ box
 
 ---
 
