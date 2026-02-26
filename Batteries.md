@@ -2,13 +2,13 @@
 
 ### Ampere and Voltage Levels
 - Higher mAh batteries are longer lasting
-- Voltage output is independent of ampere (current) level
+- Maximum power of Arduino UNO R3 
 
 ---
 
 ### A
 
-<img width="500" height="275" alt="Battery A" src="" />
+<img width="500" height="302" alt="Battery A" src="https://github.com/user-attachments/assets/8712ac68-a151-4b1f-a748-1e4cac8513d0" />
 
 Lasts for ____
 
