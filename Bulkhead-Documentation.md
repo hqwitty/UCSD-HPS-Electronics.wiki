@@ -24,7 +24,7 @@
 
 - Cost: ~$10 per bulkhead.  
 - Pins require purchasing corresponding wires in predetermined quantities.
-
+- You would think "Wait don't you get the same issue as the previous" But this time, we can fill the cavity of the detachable component with epoxy, and the part will still be detachable. This feature needs to be tested as of 2/28/26.
 
 
 
