@@ -69,3 +69,5 @@ Using two-part epoxy resin, fill a 'coffin' with the resin and leave overnight.
 
 <img width="400" alt="IMG_3878" src="https://github.com/user-attachments/assets/1b09a8ba-793c-4ba7-a1f3-8f798af9694b" />  
 
+Video link of testing https://youtube.com/shorts/SlB_8biHOKQ
+
