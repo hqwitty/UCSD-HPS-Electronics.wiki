@@ -5,9 +5,12 @@
 - Maximum power of Arduino UNO R3 200-400 mA
 
 In ideal scenario batteries last for:
-# 2000 mAh - 10 hours
-# 3000 mAh - 15 hours
-# 6700 mAh - 33.5 hours
+
+2000 mAh - 10 hours
+
+3000 mAh - 15 hours
+
+6700 mAh - 33.5 hours
 
 ---
 
