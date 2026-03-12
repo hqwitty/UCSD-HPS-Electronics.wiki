@@ -2,14 +2,14 @@
 
 ### Ampere and Voltage Levels
 - Higher mAh batteries are longer lasting
-- Maximum power of Arduino UNO R3 
+- Maximum power of Arduino UNO R3 ma
 
 In ideal scenario batteries last for:
-### A:
-### B:
-### C:
-### D:
-### E:
+## A: 
+## B:
+## C:
+## D:
+## E:
 
 ---
 
