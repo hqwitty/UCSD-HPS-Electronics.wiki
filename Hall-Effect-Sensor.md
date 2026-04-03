@@ -32,7 +32,8 @@ Link to product: [A1302 Linear Hall Effect Sensors Chip](https://a.co/d/01TWotbW
 ### Example Arduino Code
 
 
-```/*
+```
+/*
                       ----- Power
 Flatt side of sensor  ----- Ground
                       ----- Output
