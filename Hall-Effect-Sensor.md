@@ -32,7 +32,18 @@ Link to product: [A1302 Linear Hall Effect Sensors Chip](https://a.co/d/01TWotbW
 ### Example Arduino Code
 
 
-```const int hallPin = A0;
+```/*
+                      ----- Power
+Flatt side of sensor  ----- Ground
+                      ----- Output
+*/
+
+/*
+Round side is more sensitive to magnets (Both sides are sensitive). 
+*/
+
+
+const int hallPin = A0;
 const int LEDPin = 2;
 
 const int center = 125;
