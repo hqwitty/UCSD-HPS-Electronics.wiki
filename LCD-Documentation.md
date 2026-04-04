@@ -37,7 +37,7 @@ Further questions:
 
 ## Main Code Files
 [**/Code/25-26/LCD_DisplayWidgets/**](https://github.com/kento-bushey/UCSD-HPS-Electronics/tree/main/Code/25-26/LCD_DisplayWidgets)
-- Directory containing current Arduino c++ files for LCD display 
+- Directory containing the current Arduino C++ files for the LCD display 
 
 ## Documentation
 - Documentation for the main RA8875 library can be found [here](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-gfx-graphics-library.pdf)
