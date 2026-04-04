@@ -3,8 +3,34 @@
 * Modeling coffin for Magnet waterproofing
 * Modeling new magnet holder for on/off switch
 * Modeling frame for new bigger box
-    * Location of batter
-    * Test
-* 
+    * Location of battery
+    * Arduino + Breadboard
+    * Bulkheads into box (3?)
+* wire connection coffins (Also update github about this, see hall effect sensor waterproofing)
 
-Tolerance: 0.2mm
+### Organizing/document keeping
+* Organize github
+    * Add page for electromegnet?
+    * Add page for 3d printing with the new 3d printer (How to set up and use)
+    * Add page for Submarine layout
+* Organize storage
+    * Write on tape and organize the drawers and boxes (Ideally no more boxes)
+    * Laser cut better storage boxes (Less flimsy? Idk figure it out)
+    * 
+
+### Schematics:
+* Create a schematic for the LCD box (What software? idk)
+
+### Hannah/LCD:
+* Program LCD display
+* Program in scheduling/alert system
+    * Normal UI disappears and alert system turns on
+
+### Peter:
+* Joystick testing with magnet
+
+### Luke(i):
+* Rig testing
+
+### Luke(h):
+* Plotter
