@@ -35,10 +35,9 @@ Further questions:
 [**Adafruit BusIO**](https://github.com/adafruit/Adafruit_BusIO)
 - IO communication library used for communicating with the driver board.   
 
-## Starter Code
-
+## Main Code Files
 [**/Code/25-26/LCD_DisplayWidgets/**](https://github.com/kento-bushey/UCSD-HPS-Electronics/tree/main/Code/25-26/LCD_DisplayWidgets)
-- Directory containing current Arduino code files for LCD display 
+- Directory containing current Arduino c++ files for LCD display 
 
 ## Documentation
 - Documentation for the main RA8875 library can be found [here](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-gfx-graphics-library.pdf)
