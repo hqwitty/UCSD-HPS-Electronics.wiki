@@ -36,3 +36,6 @@
 
 ### Luke(h):
 * Plotter
+
+### For fun
+* UCSD electronics website hosted on github
