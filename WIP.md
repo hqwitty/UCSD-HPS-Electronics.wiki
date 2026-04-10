@@ -40,3 +40,9 @@
 
 ### For fun
 * UCSD electronics website hosted on github
+
+### Pooltest 5/9/26
+* https://a360.co/41Johjn
+Slide In LCD Assembly
+* Need Arduino, breadboard, 6V Battery, 
+* Anything else (0.2mm tolerance)
