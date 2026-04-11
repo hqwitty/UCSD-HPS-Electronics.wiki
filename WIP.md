@@ -28,6 +28,7 @@
 * Program in scheduling/alert system
     * Normal UI disappears and alert system turns on
 * Charging LCD box battery
+* CAD Magnet switch holder
 
 ### Peter:
 * Joystick testing with magnet
