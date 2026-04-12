@@ -27,7 +27,7 @@
 * Program LCD display
 * Program in scheduling/alert system
     * Normal UI disappears and alert system turns on
-* --Charging LCD box battery--
+* -Charging LCD box battery-
 * CAD Magnet switch holder
 
 ### Peter:
