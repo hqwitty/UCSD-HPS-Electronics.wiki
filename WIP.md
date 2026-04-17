@@ -42,7 +42,7 @@
 ### For fun
 * UCSD electronics website hosted on github
 
-### Pooltest 5/10/26 Sunday 11-2pm
+### Pooltest 5/10/26 Sunday 12-2pm
 * https://a360.co/41Johjn
 Slide In LCD Assembly
 * Need Arduino, breadboard, 6V Battery, 
