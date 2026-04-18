@@ -6,7 +6,7 @@
 The buoy is held down by the pilot for the entirety of the journey. The program is initialized when the button is first pressed. If the button is released the Arduino will start a five second countdown. If the button is not re-pressed within that five seconds, the electromagnet will turn off and release the buoy.
 </p>
 
-<h2>3D Model Squeeze Trigger Buoy</h2>
+<h2>Buoy 3D Model</h2>
 <img width="487" height="209" alt="3D Model Squeeze Trigger Buoy" src="https://github.com/user-attachments/assets/9b209609-0f28-419f-b8dc-9796ea981dd5" />
 
 <h2>3D Printed Buoy Connected to Arduino</h2>
