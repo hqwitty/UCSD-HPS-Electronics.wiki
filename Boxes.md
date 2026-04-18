@@ -16,6 +16,7 @@ This page documents the boxes used for the UCSD-HPS electronics setup, including
 - Magnetic [Switch and Holder](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Magnetic-Switches)
 - SP13 6-Pin Waterproof [Male Plug / Female Socket](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Bulkhead-Documentation#sp13-6-pin-waterproof-male-plug--female-socket-panel-mount)
 - Waterproof [USB-C Panel Mount Coupler](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Bulkhead-Documentation#waterproof-usb-c-panel-mount-coupler-dual-port-usb-31-type-c) (Dual Port USB 3.1 Type-C)
+- LCD [frame](https://a360.co/41Johjn)
 
 ### Placement
 - 
