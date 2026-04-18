@@ -2,7 +2,7 @@
 
 ## Battery Charging Wiring
 - To charge, flip magnetic switch off and connect charger through top USB-C port
-<img width="1620" height="1215" alt="battery charging wiring" src="https://github.com/user-attachments/assets/233728de-d1c0-4882-abde-3e97247109c5" />
+<img width="810" height="607" alt="battery charging wiring" src="https://github.com/user-attachments/assets/233728de-d1c0-4882-abde-3e97247109c5" />
 
 ### Ampere and Voltage Levels
 - Higher mAh batteries are longer lasting
