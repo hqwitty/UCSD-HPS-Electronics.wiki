@@ -40,7 +40,7 @@ Further questions:
 - Directory containing the current Arduino C++ files for the LCD display 
 
 ## Documentation
-- Documentation for the main RA8875 library can be found [here](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-gfx-graphics-library.pdf) test test test.
+- Documentation for the main RA8875 library can be found [here](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-gfx-graphics-library.pdf).
 
 ### drawBezier() method
 In addition, the added method:
