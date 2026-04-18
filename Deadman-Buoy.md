@@ -1,5 +1,3 @@
-Hall-effect Trigger
-
 <h2>Deadman Buoy Initial Sketch</h2>
 <img width="374" height="207" alt="Deadman Buoy Initial Sketch" src="https://github.com/user-attachments/assets/23b3331a-06da-494c-a690-cab605425f5c" />
 
@@ -7,10 +5,15 @@ Hall-effect Trigger
 <p>
 The buoy is held down by the pilot for the entirety of the journey. The program is initialized when the button is first pressed. If the button is released the Arduino will start a five second countdown. If the button is not re-pressed within that five seconds, the electromagnet will turn off and release the buoy.
 </p>
+
+<h2>3D Model Squeeze Trigger Buoy</h2>
+<img width="487" height="209" alt="3D Model Squeeze Trigger Buoy" src="https://github.com/user-attachments/assets/9b209609-0f28-419f-b8dc-9796ea981dd5" />
+
+<h2>3D Printed Buoy Connected to Arduino</h2>
 <img width="543" height="659" alt="3D Printed Buoy Connected to Arduino" src="https://github.com/user-attachments/assets/8665f616-e36d-4e0e-9547-09c599cf46f1" />
 
 
-<img width="487" height="209" alt="3D Model Squeeze Trigger Buoy" src="https://github.com/user-attachments/assets/9b209609-0f28-419f-b8dc-9796ea981dd5" />
+
 
 
 
