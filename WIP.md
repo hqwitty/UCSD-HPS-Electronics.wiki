@@ -6,7 +6,7 @@
     * Location of battery
     * Arduino + Breadboard
     * Bulkheads into box (3?)
-* wire connection coffins (Also update github about this, see hall effect sensor waterproofing) (done but needs to be printed and epoxied)
+* wire connection coffins (Also update github about this, see hall effect sensor waterproofing) (done but needs to be epoxied)
 
 ### Organizing/document keeping
 * Organize github
