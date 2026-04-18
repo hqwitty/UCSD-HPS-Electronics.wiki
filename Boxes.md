@@ -12,7 +12,7 @@ This page documents the boxes used for the UCSD-HPS electronics setup, including
 
 ### Contents
 - LCD [Screen and Frame](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/LCD-Documentation)
-- LCD [Frame Fusion Model](https://a360.co/41Johjn)
+- LCD [Frame Fusion 360 Model](https://a360.co/41Johjn)
 - 6V 2000 mAh [Battery E](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Batteries#e)
 - Magnetic [Switch and frame](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Magnetic-Switches)
 - SP13 6-Pin Waterproof [Male Plug / Female Socket](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Bulkhead-Documentation#sp13-6-pin-waterproof-male-plug--female-socket-panel-mount)
