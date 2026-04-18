@@ -20,6 +20,6 @@ Admin/Guides:
 
 [Works in Progress](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/WIP)
 
-Github [Downloading Files Guide](___)
+Downloading [Github Files Guide](___)
 
-Free Student [Fusion 360 Guide]()
+Downloading Free Student [Fusion 360 Guide]()
