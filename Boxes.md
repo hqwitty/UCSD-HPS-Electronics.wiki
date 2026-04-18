@@ -11,10 +11,11 @@ This page documents the boxes used for the UCSD-HPS electronics setup, including
 [Product Link](https://www.polycase.com/ml-48f)
 
 ### Contents
-- LCD [screen and holder](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/LCD-Documentation)
-- 6V 2000 mAh [battery E](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Batteries#e)
-- Magnetic [switch and holder](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Magnetic-Switches)
-- 
+- LCD [Screen and Holder](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/LCD-Documentation)
+- 6V 2000 mAh [Battery E](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Batteries#e)
+- Magnetic [Switch and Holder](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Magnetic-Switches)
+- SP13 6-Pin Waterproof [Male Plug / Female Socket](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Bulkhead-Documentation#sp13-6-pin-waterproof-male-plug--female-socket-panel-mount)
+- Waterproof [USB-C Panel Mount Coupler](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Bulkhead-Documentation#waterproof-usb-c-panel-mount-coupler-dual-port-usb-31-type-c) (Dual Port USB 3.1 Type-C)
 
 ### Placement
 - 
