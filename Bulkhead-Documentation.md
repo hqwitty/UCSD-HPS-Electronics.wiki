@@ -192,3 +192,5 @@ Step bit, nice finish.
 ---
 
 Waterproofing results to be updated.
+
+Waterproof testing
