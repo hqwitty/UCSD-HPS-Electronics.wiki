@@ -13,7 +13,7 @@ This page documents the boxes used for the UCSD-HPS electronics setup, including
 ### Contents
 - LCD [screen](____)
 - LCD screen [holder](____)
-- 6V 2000 mAh [battery E](___)
+- 6V 2000 mAh [battery E](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Batteries#e)
 - Magnetic [switch and holder](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Magnetic-Switches)
 - 
 
