@@ -20,7 +20,7 @@
 * Organize storage
     * Write on tape and organize the drawers and boxes (Ideally no more boxes)
     * Laser cut better storage boxes (Less flimsy? Idk figure it out)
-    * 
+    * Add a good sidebar
 
 ### Schematics:
 * Create a schematic for the LCD box (What software? idk)
