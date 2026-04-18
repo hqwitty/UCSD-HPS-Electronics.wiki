@@ -15,3 +15,8 @@ Electrical:
 [LCD Documentation](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/LCD-Documentation)
 
 [Batteries](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Batteries)
+
+Admin/Guides:
+[Works in Progress](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/WIP)
+Github [Downloading Files Guide](___)
+Free Student [Fusion 360 Guide]()
