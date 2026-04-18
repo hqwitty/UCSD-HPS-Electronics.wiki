@@ -11,6 +11,10 @@ This page documents the boxes used for the UCSD-HPS electronics setup, including
 [Product Link](https://www.polycase.com/ml-48f)
 
 ### Contents
+- [LCD screen](____)
+- [LCD screen holder](____)
+- [6V 2000 mAh battery E](___)
+- [Magnetic switch and holder](____)
 - 
 
 ### Placement
