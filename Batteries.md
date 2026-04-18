@@ -34,6 +34,9 @@ In ideal scenario batteries last for:
 
 ### C + D:
 
+<img width="1812" height="1359" alt="Battery C" src="https://github.com/user-attachments/assets/90df00e8-3821-420f-bd33-d77324cd22a7" />
+
+
 <img width="500" height="382" alt="Battery C" src="https://github.com/user-attachments/assets/313610f5-45af-434d-a592-da5c8344c7b2"/>
 <img width="500" height="397" alt="Battery D" src="https://github.com/user-attachments/assets/721fe40d-0a50-4b4d-8863-69480f0705a0"/>
 
