@@ -1,4 +1,4 @@
-Waterproofing:
+*** Waterproofing:
 
 [Bulkheads](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Bulkhead-Documentation)
 
@@ -6,7 +6,7 @@ Waterproofing:
 
 [Pressure Chamber](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Pressure-Chamber)
 
-Electrical:
+*** Electrical:
 
 [Magnetic Switches](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Magnetic-Switches)
 
@@ -16,7 +16,7 @@ Electrical:
 
 [Batteries](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Batteries)
 
-Admin/Guides:
+*** Admin/Guides:
 
 [Works in Progress](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/WIP)
 
