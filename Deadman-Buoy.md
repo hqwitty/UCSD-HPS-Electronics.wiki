@@ -1,7 +1,7 @@
 Hall-effect Trigger
 
 <h2>Deadman Buoy Initial Sketch</h2>
-<img width="374" height="207" alt="Deadman Buoy Initial Sketch" src="https://github.com/user-attachments/assets/23b3331a-06da-494c-a690-cab605425f5c" /
+<img width="374" height="207" alt="Deadman Buoy Initial Sketch" src="https://github.com/user-attachments/assets/23b3331a-06da-494c-a690-cab605425f5c" />
 
 <h2>Functionality of Buoy</h2> 
 <p>
