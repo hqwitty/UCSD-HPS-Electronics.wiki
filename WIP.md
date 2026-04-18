@@ -15,6 +15,8 @@
     * Add page for electromagnet?
     * Add page for 3d printing with the new 3d printer (How to set up and use)
     * Add page for Submarine layout
+    * Add page for how to set up your fusion account
+    * Add page for how to download LCD files and such and get that working.
 * Organize storage
     * Write on tape and organize the drawers and boxes (Ideally no more boxes)
     * Laser cut better storage boxes (Less flimsy? Idk figure it out)
