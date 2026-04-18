@@ -1,7 +1,9 @@
 Hall-effect Trigger
 
 <h2>Deadman Buoy Initial Sketch</h2>
-<img width="374" height="207" alt="Deadman Buoy Initial Sketch" src="https://github.com/user-attachments/assets/23b3331a-06da-494c-a690-cab605425f5c" /<h2>Functionality of Buoy</h2> 
+<img width="374" height="207" alt="Deadman Buoy Initial Sketch" src="https://github.com/user-attachments/assets/23b3331a-06da-494c-a690-cab605425f5c" /
+
+<h2>Functionality of Buoy</h2> 
 <p>
 The buoy is held down by the pilot for the entirety of the journey. The program is initialized when the button is first pressed. If the button is released the Arduino will start a five second countdown. If the button is not re-pressed within that five seconds, the electromagnet will turn off and release the buoy.
 </p>
