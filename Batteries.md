@@ -1,6 +1,6 @@
 ## Batteries
 
-### Battery Charging Wiring
+### Battery Charging
 - To charge, flip magnetic switch off and connect charger through top USB-C port
 <img width="810" height="607" alt="battery charging wiring" src="https://github.com/user-attachments/assets/233728de-d1c0-4882-abde-3e97247109c5" />
 
