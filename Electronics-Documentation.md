@@ -14,4 +14,4 @@ Electrical:
 
 [LCD Documentation](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/LCD-Documentation)
 
-[Batteries]()
+[Batteries](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Batteries)
