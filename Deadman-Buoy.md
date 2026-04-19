@@ -8,7 +8,7 @@
 <h2>Buoy Switch 3D Model</h2>
 <img width="487" height="209" alt="3D Model Squeeze Trigger Buoy" src="https://github.com/user-attachments/assets/9b209609-0f28-419f-b8dc-9796ea981dd5" />
 
-<p>The design was slightly adjusted to make it easier to hold by just grabbing the handle instead of pressing a button. This also allows for easier implementation of a <a href="https://en.wikipedia.org/wiki/Hall_effect_sensor" target="_blank" rel="noopener noreferrer">hall-effect sensor</a>  which is used to detect the magnet, placed in the trigger on the handle, and figure out when its squeezed or released.</p>
+<p>The design was slightly adjusted to make it easier to hold by just grabbing the handle instead of pressing a button. This also allows for easier implementation of a <a href="https://en.wikipedia.org/wiki/Hall_effect_sensor" target="_blank" rel="noopener noreferrer">hall-effect sensor</a>  which is used to detect the magnet, placed in the trigger on the handle, and sense when its squeezed or released.</p>
 
 
 <h2>3D Printed Buoy Switch Connected to Arduino</h2>
