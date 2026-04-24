@@ -1,7 +1,6 @@
 ## Available tasks:
 ### 3d modeling:
 * Modeling coffin for Magnet waterproofing (Done but needs to be printed)
-* Modeling new magnet holder for on/off switch
 * Modeling frame for new bigger box
     * Location of battery
     * Arduino + Breadboard
@@ -30,7 +29,7 @@
 * Program in scheduling/alert system
     * Normal UI disappears and alert system turns on
 * ~~Charging LCD box battery~~
-* ~~CAD Magnet switch holder~~
+* ~~CAD New magnet holder for on/off switch~~
 
 ### Peter:
 * Joystick testing with magnet
