@@ -20,6 +20,6 @@
 
 [Works in Progress](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/WIP)
 
-Downloading [LCD Files Guide](___)
+Guide for Downloading [LCD Files](___)
 
 Link to Download Free Student [Fusion 360](https://www.autodesk.com/education/edu-software/overview?utm_source=bw_us&utm_medium=In_ref&utm_campaign=edumkt_bw_eg#FSN)
