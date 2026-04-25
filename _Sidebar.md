@@ -1,3 +1,7 @@
+# Directories
+* [[Waterproofing]]
+* [[
+
 # Projects
 * [[Batteries]]
 * [Boxes](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Boxes)
