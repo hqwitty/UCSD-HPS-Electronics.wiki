@@ -6,6 +6,7 @@
     * Arduino + Breadboard
     * Bulkheads into box (3?)
 * wire connection coffins (Also update github about this, see hall effect sensor waterproofing) (done but needs to be epoxied)
+* 3D printing holder for Deadman buoy metal disc with gap for resin layer, solder magnet to big box
 
 ### Organizing/document keeping
 * Organize github
