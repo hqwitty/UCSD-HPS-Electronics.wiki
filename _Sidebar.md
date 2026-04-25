@@ -1,5 +1,6 @@
 # Directories
 * [[Waterproofing]]
+* [[Weekly Notes]]
 * [[
 
 # Projects
