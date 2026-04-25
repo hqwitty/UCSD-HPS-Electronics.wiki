@@ -21,6 +21,8 @@
     * Write on tape and organize the drawers and boxes (Ideally no more boxes)
     * Laser cut better storage boxes (Less flimsy? Idk figure it out)
     * Add a good sidebar
+* Make our Own Website
+    * Make our own version of Obsidian so notes are connected and it looks pretty to impress sponsors.
 
 ### Schematics:
 * Create a schematic for the LCD box (What software? idk)
