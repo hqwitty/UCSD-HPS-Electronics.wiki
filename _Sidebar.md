@@ -10,7 +10,6 @@
 * [Pressure Chamber](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Pressure-Chamber)
 * [Servos](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Servos)
 
-/Info
 # Info
 * [Home](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki)
 * [UCSD-HPS-Electronics Wiki](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki#ucsd-hps-electronics-wiki)
