@@ -194,3 +194,19 @@ Step bit, nice finish.
 Waterproofing results to be updated.
 
 Waterproof testing
+
+---
+
+Research further:
+
+https://www.aliexpress.us/item/2251832570925901.html?spm=a2g0o.productlist.main.23.43aa3iTh3iTh5A&algo_pvid=7b2f07fb-133e-4e33-b85a-fb02a668bb16&algo_exp_id=7b2f07fb-133e-4e33-b85a-fb02a668bb16-20&pdp_ext_f=%7B%22order%22%3A%226001%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21USD%211.78%211.25%21%21%211.78%211.25%21%40210328d417775749530992993e3f65%2112000046695116135%21sea%21US%216452185011%21X%211%210%21n_tag%3A-29919%3Bd%3A36ec700b%3Bm03_new_user%3A-29895&curPageLogUid=NQFn7qIVgRS4&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A32757240653%7C_p_origin_prod%3A
+
+https://www.aliexpress.us/item/2255799893315943.html?spm=a2g0o.productlist.main.24.43aa3iTh3iTh5A&algo_pvid=7b2f07fb-133e-4e33-b85a-fb02a668bb16&algo_exp_id=7b2f07fb-133e-4e33-b85a-fb02a668bb16-21&pdp_ext_f=%7B%22order%22%3A%22125%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21USD%212.26%212.03%21%21%212.26%212.03%21%40210328d417775749530992993e3f65%2110000000211802128%21sea%21US%216452185011%21X%211%210%21n_tag%3A-29919%3Bd%3A36ec700b%3Bm03_new_user%3A-29895&curPageLogUid=9boodlCeezha&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A4000079630695%7C_p_origin_prod%3A
+
+This one is good?
+https://www.aliexpress.us/item/3256809856081754.html?spm=a2g0o.productlist.main.28.43aa3iTh3iTh5A&algo_pvid=7b2f07fb-133e-4e33-b85a-fb02a668bb16&algo_exp_id=7b2f07fb-133e-4e33-b85a-fb02a668bb16-25&pdp_ext_f=%7B%22order%22%3A%22270%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21USD%216.15%211.99%21%21%2141.84%2113.54%21%40210328d417775749530992993e3f65%2112000050926467996%21sea%21US%216452185011%21X%211%210%21n_tag%3A-29919%3Bd%3A36ec700b%3Bm03_new_user%3A-29895%3BpisId%3A5000000203799455&curPageLogUid=cE0LKSAIo59b&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005010042396506%7C_p_origin_prod%3A
+
+General Search:
+https://www.aliexpress.us/w/wholesale-sp13-waterproof-connector-6p.html?spm=a2g0o.productlist.search.0
+
+Amazon link for the one we already have is at the top of this page.
