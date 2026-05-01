@@ -36,7 +36,7 @@ Price: $7–10
 Product Link: https://a.co/d/0dtU4ycA  
 
 ### Notes
--  We will be using SP1310/S6I and SP1310/P6I connectors. Type I connectors have outer diameter range 4-6.5 mm, and out cable has diameter 4.5mm.
+-  We will be using SP1310/S6I and SP1310/P6I connectors. Type I connectors have outer diameter range 4-6.5 mm, and our cable has diameter 4.5mm.
 - 
 
 ### Usage
