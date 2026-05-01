@@ -108,6 +108,8 @@ Product Link: https://a.co/d/039xJJgL
 
 *Wooden pieces used in the process*  
 
+Note that using the 1/2 drill bit size resulted in a slightly too small hole for the SP13 Bulkhead penetrator. Needed to sand it in order for the right fit.
+
 ---
 
 ### Step Bit Usage
