@@ -5,3 +5,7 @@ Tested in bucket
 
 TODO
  - Pool test the servo at depth
+
+White strip -> Digital control (Signal)
+Middle -> 5V
+Opposite white strip -> GND
