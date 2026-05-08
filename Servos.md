@@ -11,6 +11,8 @@ White strip -> Digital control (Signal)
 Middle -> 5V
 
 Opposite white strip -> GND
+
+
 <img width="600" alt="IMG_5104" src="https://github.com/user-attachments/assets/53144d87-58f0-4500-b6d4-bc9fc75ee764" />
 <img width="600" alt="IMG_5103" src="https://github.com/user-attachments/assets/639965ec-d162-4125-a5ae-48f440b05ac9" />
 <img width="600" alt="IMG_5102" src="https://github.com/user-attachments/assets/d2c3470d-ac7a-4feb-8381-b21fe64276b3" />
