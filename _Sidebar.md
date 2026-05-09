@@ -8,6 +8,9 @@
 
 # Projects
 * [[Batteries]]
+* [Boxes](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Boxes)
+* [Bulkhead Documentation](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Bulkhead-Documentation)
+* [Pressure Chamber](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Pressure-Chamber)
 * [Deadman Buoy](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Deadman-Buoy)
 * [Electromagnet](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Electromagnet)
 * [Hall Effect Sensor](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Hall-Effect-Sensor)
