@@ -12,6 +12,10 @@ Middle -> 5V
 
 Opposite white strip -> GND
 
+## SERVO Wire (5/8/26) 
+
+
+
 
 <img width="600" alt="IMG_5104" src="https://github.com/user-attachments/assets/53144d87-58f0-4500-b6d4-bc9fc75ee764" />
 <img width="600" alt="IMG_5103" src="https://github.com/user-attachments/assets/639965ec-d162-4125-a5ae-48f440b05ac9" />
