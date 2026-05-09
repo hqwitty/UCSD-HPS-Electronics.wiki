@@ -1,7 +1,10 @@
-# Directories
-* [[Waterproofing]]
+# Info
+* [Home](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki)
+* [Navigation](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki#navigation)
+* [Electronics Documentation](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Electronics-Documentation)
 * [[Weekly Notes]]
-* [[
+* [How to Download Use LCD Files](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/How-to-Download-Use-LCD-Files)
+* [WIP](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/WIP)
 
 # Projects
 * [[Batteries]]
@@ -11,10 +14,3 @@
 * [LCD Documentation](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/LCD-Documentation)
 * [Magnetic Switches](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Magnetic-Switches)
 * [Servos](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Servos)
-
-# Info
-* [Home](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki)
-* [Navigation](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki#navigation)
-* [Electronics Documentation](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Electronics-Documentation)
-* [How to Download Use LCD Files](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/How-to-Download-Use-LCD-Files)
-* [WIP](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/WIP)
