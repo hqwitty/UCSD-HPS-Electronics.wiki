@@ -13,3 +13,8 @@ Weekly Notes of meetings:
 05/09/26
 - Epoxied servo/DMB box bulkheads and 3D printed wire holder
 - Worked on fixing ultrasonic sensor code and wiring
+
+05/10/26
+- Pool test day
+- DMB box did not leak, electromagnet strength is weak and buoy release is delayed
+- Servo box leaked after 8 mins 14 ft underwater 1st attempt, did not leak after 5 mins 14 ft underwater 2nd attempt, electronics not attempted
