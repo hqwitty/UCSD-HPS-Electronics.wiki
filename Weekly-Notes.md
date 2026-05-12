@@ -11,5 +11,5 @@ Weekly Notes of meetings:
 - Science is green
 
 05/09/26
-- Epoxied servo and DMB box bulkheads and 3D printed wire holder
-- Worked on fixing 
+- Epoxied servo/DMB box bulkheads and 3D printed wire holder
+- Worked on fixing ultrasonic sensor code and wiring
