@@ -9,3 +9,7 @@ Weekly Notes of meetings:
 - Soldered short male wires to bulkhead for big box
 - Soldered Servo to long, ~ 3m cable
 - Science is green
+
+05/09/26
+- Epoxied servo and DMB box bulkheads and 3D printed wire holder
+- Worked on fixing 
