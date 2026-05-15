@@ -6,13 +6,11 @@
 * Write research notes in [the Bulkhead page](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Bulkhead-Documentation/_edit)
 
 ### 3d modeling:
-* Modeling coffin for Magnet waterproofing (Done but needs to be printed)
 * Modeling frame for new bigger box
     * Location of battery
     * Arduino + Breadboard
     * Bulkheads into box (3?)
 * wire connection coffins (Also update github about this, see hall effect sensor waterproofing) (done but needs to be epoxied)
-* 3D printing holder for Deadman buoy metal disc with gap for resin layer and solder magnet to wires from big box
 
 ### Organizing/document keeping
 * Organize github
