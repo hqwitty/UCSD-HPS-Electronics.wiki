@@ -18,3 +18,7 @@ Weekly Notes of meetings:
 - Pool test day
 - DMB box did not leak, electromagnet strength is weak and buoy release is delayed
 - Servo box leaked after 8 mins 14 ft underwater 1st attempt, did not leak after 5 mins 14 ft underwater 2nd attempt, electronics not attempted
+
+Things to fix based on pool test:
+- Bring weights that can attach more easily to the box
+- When designing 3d models to attach to the outside of the box, make sure to leave slots to more easily attach the testing weights to the box.
