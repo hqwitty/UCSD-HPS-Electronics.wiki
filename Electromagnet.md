@@ -4,7 +4,7 @@
 - 7 medium magnets with 2.8mm height ,8mm diameter
 - 1 medium large magnets with 2.7mm height ,10mm diameter
 - 15 large magnets with 2.8mm height ,12mm diameter
-_______________________________________________________________________________________________________________________________________
+______________________________________________________________________________________________________________________________________
 
 
 ![IMG_4841](https://github.com/user-attachments/assets/6fd7941b-21ee-4730-b096-c5abc23ff124)
