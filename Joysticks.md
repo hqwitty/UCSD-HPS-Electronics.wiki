@@ -8,7 +8,7 @@ After realizing its only a 4 direction joystick(no diagonal movement) we are lik
 
 ## Testing:
 
-Attempted testing was showed connecting the top contacts on one side of the joystick registered the joystick being pushed forward, but not backwards or any other direction.
+Attempted testing was showed connecting the top contacts on one side of the joystick registered the joystick being pushed only forward
 
 <img width="300" height="400" alt="Joystick_forward_image" src="https://github.com/user-attachments/assets/c4c02bc2-be47-4f4b-9e9a-2609bbcc82c0" />
 
