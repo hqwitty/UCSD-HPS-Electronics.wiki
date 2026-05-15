@@ -1,9 +1,14 @@
 <h2>Regular Magnet Dimensions</h2>
-* 19 small 2.7mm for height, 5mm diameter
-* 16 medium small, 2.65mm for height, 6mm diameter 
-* 7 mediums, 2.8mm height ,8mm diameter
-* 1 medium large,2.7mm height ,10mm diameter
-* 15 large,2.8mm height ,12mm diameter
+
+- 19 small 2.7mm for height, 5mm diameter         
+ 
+- 16 medium small, 2.65mm for height, 6mm diameter   
+
+- 7 mediums, 2.8mm height ,8mm diameter  
+
+- 1 medium large,2.7mm height ,10mm diameter  
+
+- 15 large,2.8mm height ,12mm diameter  
 
 ***
 
