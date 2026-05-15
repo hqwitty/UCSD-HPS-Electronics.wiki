@@ -16,3 +16,4 @@
 * [LCD Documentation](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/LCD-Documentation)
 * [Magnetic Switches](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Magnetic-Switches)
 * [Servos](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Servos)
+* [[Joystick]]
