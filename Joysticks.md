@@ -1,4 +1,4 @@
-We bought the Jituihom HKD-FW24 joystick.
+We bought the Jituihom HKD-FW24 joystick because it was a relatively cheap and waterproof joystick
 
 [Amazon Link](https://www.amazon.com/Position-Momentary-Monolever-Joystick-HKD-FW24/dp/B0FXR7JL2Y)
 
