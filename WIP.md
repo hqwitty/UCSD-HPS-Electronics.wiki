@@ -14,9 +14,7 @@
 
 ### Organizing/document keeping
 * Organize github
-    * Document all magnets and dimensions
     * Document springs and dimensions (Just upload a pic of the box)
-    * Add page for electromagnet?
     * Add page for 3d printing with the new 3d printer (How to set up and use)
     * Add page for Submarine layout
     * Add page for how to set up your fusion account
