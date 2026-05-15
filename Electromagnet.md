@@ -1,4 +1,4 @@
-*** Regular Magnet Dimensions
+<h2>Regular Magnet Dimensions</h2>
 - 19 small magnets with 2.7mm for height, 5mm diameter
 - 16 medium small magnets with 2.65mm for height, 6mm diameter 
 - 7 medium magnets with 2.8mm height ,8mm diameter
