@@ -1,5 +1,9 @@
 We bought the Jituihom HKD-FW24 joystick.
 
+[Amazon Link](https://www.amazon.com/Position-Momentary-Monolever-Joystick-HKD-FW24/dp/B0FXR7JL2Y)
+
+[Alibaba Link](https://www.aliexpress.us/item/2251832730362692.html#nav-description)
+
 After realizing its only a 4 direction joystick(no diagonal movement) we are likely going to return it.
 
 Attempted testing was unsuccessful since we couldn't get an output regardless of the pins we connected it to.
