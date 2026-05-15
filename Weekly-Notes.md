@@ -22,3 +22,6 @@ Weekly Notes of meetings:
 Things to fix based on pool test:
 - Bring weights that can attach more easily to the box
 - When designing 3d models to attach to the outside of the box, make sure to leave slots to more easily attach the testing weights to the box.
+
+05/14/26
+- Realized the joysticks(Jituihom HKD-FW24) can only move in 4 directions, no diagonals. Testing resulted in no output and could not find a data sheet for the device.
