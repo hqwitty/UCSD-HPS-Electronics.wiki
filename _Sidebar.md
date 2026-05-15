@@ -12,7 +12,7 @@
 * [[Deadman Buoy]]
 * [[Electromagnet]]
 * [[Hall Effect Sensor]]
-* [[Joystick]]
+* [[Joysticks]]
 * [[LCD Documentation]]
 * [[Magnetic Switches]]
 * [[Pressure Chamber]]
