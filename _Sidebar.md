@@ -4,6 +4,7 @@
 * [[Weekly Notes]]
 * [How to Download Use LCD Files](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/How-to-Download-Use-LCD-Files)
 * [WIP](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/WIP)
+* [[How To Set Up Fusion Account]]
 
 # Projects
 * [[Batteries]]
