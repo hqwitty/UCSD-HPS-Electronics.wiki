@@ -2,5 +2,5 @@
 
 2) Extract the file
 
-3) Open the _____ with the program Arduino IDE
+3) Open the _____ file with the program Arduino IDE
 
