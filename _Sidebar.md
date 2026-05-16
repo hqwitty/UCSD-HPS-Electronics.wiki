@@ -3,7 +3,7 @@
 * [[Electronics Documentation]]
 * [[WIP]]
 * [[Weekly Notes]]
-* [[How to Download Use LCD Files]]
+* [[How to Download LCD Files]]
 * [[How To Set Up Fusion Account]]
 
 # Projects
