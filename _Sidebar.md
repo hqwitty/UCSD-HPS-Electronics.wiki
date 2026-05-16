@@ -1,6 +1,6 @@
 # Info
 * [Home](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki)
-* [Electronics Documentation]
+* [[Electronics Documentation]]
 * [[WIP]]
 * [[Weekly Notes]]
 * [[How to Download Use LCD Files]]
