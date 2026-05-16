@@ -28,5 +28,5 @@ Things to fix based on pool test:
 
 05/16/26
 - Could not get readings from joysticks(Jituihom HKD-FW24) using multimeters
-- Worked on LCD widget coding
+- Practiced LCD widget coding
 - Presented to high schoolers
