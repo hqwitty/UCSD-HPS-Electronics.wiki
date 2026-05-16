@@ -3,7 +3,7 @@
 ### Research:
 * Research SP13 and write about why the cable outer diameter is inconsistent
 * Find duplicate ali-express product
-* Write research notes in [the Bulkhead page](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Bulkhead-Documentation/_edit)
+* Write research notes in [the Bulkhead page](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Bulkhead-Documentation)
 
 ### 3d modeling:
 * Modeling frame for new bigger box
