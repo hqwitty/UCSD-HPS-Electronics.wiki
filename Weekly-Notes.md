@@ -25,3 +25,8 @@ Things to fix based on pool test:
 
 05/14/26
 - Realized the joysticks(Jituihom HKD-FW24) can only move in 4 directions, no diagonals. Testing resulted in no output and could not find a data sheet for the device.
+
+05/16/26
+- Could not get readings from joysticks(Jituihom HKD-FW24) using multimeters.
+- Worked on LCD widget coding
+- 
