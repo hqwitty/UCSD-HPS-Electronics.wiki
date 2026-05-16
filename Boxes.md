@@ -21,7 +21,7 @@ This page documents the boxes used for the UCSD-HPS electronics setup, including
 ### Placement
 - Waterproof 6-pin plug/socket and USB-C panel mount coupler epoxied into holes drilled in width-wise side
 - Battery by bulkhead side
-- LCD frame between battery and magnetic switch, slots onto two box ___
+- LCD frame between battery and magnetic switch, slots onto box
 - Magnetic switch on opposite width-wise side; two separate components screwed into box holes
 - Mini breadboard against length-wise side of box for battery/switch circuit
 - LCD breadboard and Arduino UNO contained in LCD holder
