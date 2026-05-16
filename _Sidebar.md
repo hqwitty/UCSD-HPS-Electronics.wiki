@@ -1,9 +1,9 @@
 # Info
 * [Home](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki)
-* [Electronics Documentation](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Electronics-Documentation)
+* [Electronics Documentation]
+* [[WIP]]
 * [[Weekly Notes]]
-* [How to Download Use LCD Files](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/How-to-Download-Use-LCD-Files)
-* [WIP](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/WIP)
+* [[How to Download Use LCD Files]]
 * [[How To Set Up Fusion Account]]
 
 # Projects
