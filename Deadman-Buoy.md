@@ -14,5 +14,4 @@
 <h2>3D Printed Buoy Switch Connected to Arduino</h2>
 <img width="543" height="659" alt="3D Printed Buoy Connected to Arduino" src="https://github.com/user-attachments/assets/8665f616-e36d-4e0e-9547-09c599cf46f1" />
 
-<h2>Deadman Buoy Box Setup 05/26</h2>
-<img width="843.5" height="632" alt="image" src="https://github.com/user-attachments/assets/b3ed84de-f23a-4c2d-aa85-e401953e61a5" />
+
