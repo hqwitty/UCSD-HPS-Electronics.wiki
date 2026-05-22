@@ -57,4 +57,4 @@ Slide In LCD Assembly
 
 ### Pooltest 5/30 Weekend
 * Stronger magnet, no residual magnetism
-* Interior bulkhead resin coffins
+* Interior bulkhead coffins for resin
