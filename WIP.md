@@ -25,6 +25,7 @@
     * Add a good sidebar
 * Make our Own Website
     * Make our own version of Obsidian so notes are connected and it looks pretty to impress sponsors.
+* Measure pulling force of magnet and pulling force of buoy (buoyancy)
 
 ### Schematics:
 * Create a schematic for the LCD box (What software? idk)
