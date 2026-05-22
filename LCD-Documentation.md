@@ -104,7 +104,7 @@ The `Widget` class gets initialized with the following member variables that sho
 
 eg, you might call `screen->drawRect(pos.x, pos.y, pos.x + w, pos.y + h, color1)` to draw a box around the widget. 
 
-There is also an optional abstract method, `DrawBackground(color1, color2, color3)` which can be used to draw a constant background that does not change with sensor readings. This saves time by not redrawing features like bounding boxes or sensor labels. Single-color and two-color methods are also implemented already, in the same way as the single color `Draw` method.
+There is also an optional method that you can override, `DrawBackground(color1, color2, color3)`, which can be used to draw a constant background that does not change with sensor readings. This saves time by not redrawing features like bounding boxes or sensor labels. Single-color and two-color methods are also implemented already, in the same way as the single color `Draw` method.
 
 ### Calling widgets:
 The main .ino program contains an array of `Widget*` pointers. 
