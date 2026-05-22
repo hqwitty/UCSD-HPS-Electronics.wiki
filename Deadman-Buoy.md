@@ -14,4 +14,3 @@
 <h2>3D Printed Buoy Switch Connected to Arduino</h2>
 <img width="543" height="659" alt="3D Printed Buoy Connected to Arduino" src="https://github.com/user-attachments/assets/8665f616-e36d-4e0e-9547-09c599cf46f1" />
 
-
