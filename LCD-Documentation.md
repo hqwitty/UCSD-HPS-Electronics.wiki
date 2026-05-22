@@ -25,8 +25,8 @@ Further questions:
 <br><br>
 # Code
 
-## Required Libraries
-[**Adafruit GFX**](https://github.com/kento-bushey/UCSD-HPS-Electronics/tree/main/libraries/Adafruit_GFX_Library)
+## Required Libraries - Download `.zip` files and unpack in the Arduino IDE.
+[**Adafruit GFX**](https://github.com/adafruit/Adafruit-GFX-Library)
 - General graphics library for LCD boards. 
 
 [**Modified Adafruit RA8875**](https://github.com/kento-bushey/UCSD-HPS-Electronics/tree/main/libraries/Adafruit_RA8875)
