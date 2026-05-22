@@ -30,14 +30,15 @@ Further questions:
 - General graphics library for LCD boards. 
 
 [**Modified Adafruit RA8875**](https://github.com/kento-bushey/UCSD-HPS-Electronics/tree/main/libraries/Adafruit_RA8875)
-- Library specifc to the driver boards we are using. We are currently using a modified version found in `./libraries/` that contains an added function for drawing Bezier curves.
+- Library specifc to the driver boards we are using. We are currently using a modified version found in `./libraries/` that contains an added function for drawing Bezier curves. You can download the .zip file directly, and unpack it inside the Arduino editor.
 
 [**Adafruit BusIO**](https://github.com/adafruit/Adafruit_BusIO)
 - IO communication library used for communicating with the driver board.   
 
+
 ## Main Code Files
 [**/Code/25-26/LCD_DisplayWidgets/**](https://github.com/kento-bushey/UCSD-HPS-Electronics/tree/main/Code/25-26/LCD_DisplayWidgets)
-- Directory containing the current Arduino C++ files for the LCD display 
+- Directory containing the current Arduino C++ files for the LCD display. You can git clone the entire repo, or for testing download each of the files individually and put them into the arduino sketch folder. 
 
 ## Documentation
 - Documentation for the main RA8875 library can be found [here](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-gfx-graphics-library.pdf).
