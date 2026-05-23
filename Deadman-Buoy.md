@@ -16,3 +16,7 @@
 
 <h2>Buoy Box Setup 05/26</h2>
 <img width="843.5" height="632" alt="image" src="https://github.com/user-attachments/assets/b3ed84de-f23a-4c2d-aa85-e401953e61a5" />
+
+<h2>Schematic</h2>
+<img width="593" height="419" alt="Screenshot 2026-05-23 at 11 24 56" src="https://github.com/user-attachments/assets/1a5c4cf0-72d7-410d-b9bc-eeb42de86304" />
+
