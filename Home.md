@@ -12,4 +12,4 @@ Welcome to the official UCSD-HPS-Electronics wiki!
 
 ## Wishlist
 
-[Wishlist](docs.google.com/spreadsheets/d/1d_ohrdoahIs8_jZliZV9DUsLOVC3CtSrkU-Lb9poCto/edit?usp=sharing)
+[Wishlist](https://docs.google.com/spreadsheets/d/1d_ohrdoahIs8_jZliZV9DUsLOVC3CtSrkU-Lb9poCto/edit?usp=sharing)
