@@ -38,6 +38,7 @@ Product Link: https://a.co/d/0dtU4ycA
 ### Notes
 -  We will be using SP1310/S6I and SP1310/P6I connectors. Type I connectors have outer diameter range 4-6.5 mm, and our cable has diameter 4.5mm.
 - [This link](https://www.aliexpress.us/item/2251832570925901.html?spm=a2g0o.productlist.main.23.43aa3iTh3iTh5A&algo_pvid=7b2f07fb-133e-4e33-b85a-fb02a668bb16&algo_exp_id=7b2f07fb-133e-4e33-b85a-fb02a668bb16-20&pdp_ext_f=%7B%22order%22%3A%226001%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21USD%211.78%211.25%21%21%211.78%211.25%21%40210328d417775749530992993e3f65%2112000046695116135%21sea%21US%216452185011%21X%211%210%21n_tag%3A-29919%3Bd%3A36ec700b%3Bm03_new_user%3A-29895&curPageLogUid=NQFn7qIVgRS4&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A32757240653%7C_p_origin_prod%3A#nav-specification) to aliexpress has the type I connectors for cheaper. 
+- The outer cable diameter has a range instead of a specific diameter since they want to keep it open for users.
 
 ### Usage
 - 
