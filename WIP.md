@@ -1,8 +1,7 @@
 ## Available tasks:
 
 ### Research:
-* Research SP13 and write about why the cable outer diameter is inconsistent
-* Find duplicate ali-express product
+* Find duplicate ali-express product for Joystick
 * Write research notes in [the Bulkhead page](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Bulkhead-Documentation)
 
 ### 3d modeling:
