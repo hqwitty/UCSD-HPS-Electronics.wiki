@@ -55,6 +55,6 @@ Slide In LCD Assembly
 * Need Arduino, breadboard, 6V Battery, 
 * Anything else (0.2mm tolerance)
 
-### Pooltest 5/30 Weekend
+### ~~Pooltest 5/30 Weekend~~
 * Stronger magnet, no residual magnetism
 * Interior bulkhead coffins for resin
