@@ -14,7 +14,9 @@ Opposite white strip -> GND
 
 ## SERVO Wire (5/8/26) 
 
-
+GND - Black - Pin 1
+Signal - Green - Pin 2
+5V - Red - Pin 4
 
 
 <img width="600" alt="IMG_5104" src="https://github.com/user-attachments/assets/53144d87-58f0-4500-b6d4-bc9fc75ee764" />
