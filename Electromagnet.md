@@ -24,3 +24,5 @@
 <img width="947" height="1001" alt="image" src="https://github.com/user-attachments/assets/35f1007b-92c5-499e-86dc-c8ec87218acd" />
 
 The electromagnet works with potentially full strength with a simple button circuit and a 12V battery pack, but works with very weak strength and a delay with the Deadman Buoy circuit.
+
+UPDATE: Now it works for unkown causes. 
