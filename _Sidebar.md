@@ -7,6 +7,7 @@
 * [[How To Set Up Fusion Account]]
 
 # Projects
+* [[3D Printing]]
 * [[Batteries]]
 * [[Boxes]]
 * [[Bulkhead Documentation]]
