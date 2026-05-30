@@ -30,3 +30,8 @@ Things to fix based on pool test:
 - Could not get readings from joysticks(Jituihom HKD-FW24) using multimeters
 - Practiced LCD widget coding
 - Presented to high schoolers
+
+05/30/26
+- Electromagnet works with DMB circuit now!
+- Room organization
+- 3D printing guide page added
