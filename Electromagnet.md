@@ -17,7 +17,10 @@
 ![IMG_4840](https://github.com/user-attachments/assets/ab94da07-78f7-4d42-ba08-a2329f73d898)
 ![IMG_4839](https://github.com/user-attachments/assets/c4be6ce9-4873-47b7-ac79-975f06f8f181)
 
+***
+
 ## ____ Electromagnet Testing Circuit
 
 <img width="947" height="1001" alt="image" src="https://github.com/user-attachments/assets/35f1007b-92c5-499e-86dc-c8ec87218acd" />
 
+The electromagnet works with potentially full strength with a simple button circuit and a 12V battery pack, but works with very weak strength and a delay with the Deadman Buoy circuit.
