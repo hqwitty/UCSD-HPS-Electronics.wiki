@@ -31,7 +31,7 @@
 ### LCD Widget Checklist:
 * Telemetry (position/orientation)
 * Alerts/warnings
-** buoy release, humidity detection in boxes
+    * buoy release, humidity detection in boxes
 * Steering data (angle of control surfaces)
 * Pedal speed/RPM
 
