@@ -18,7 +18,7 @@ For example here's a piece with a lot of overhang (supports don't show till next
 <img width="760" height="480" alt="Bambu Studio Piece" src="https://github.com/user-attachments/assets/96d7e172-652d-4c4d-9c52-4b8dd6ceafda" />
 
 ### Step 4
-Now that you have your piece and the proper supports you want to slice your plate. Once you slice your plate you should be able to see your support as well as a bunch of information, telling you estimated time as well how much filament will be used and on what.
+Now that you have your piece and the proper supports you want to slice your plate. Once you slice your plate you should be able to see your support as well as a bunch of information, telling you estimated time as well how much filament will be used and on what.                                              
 <img width="780" height="480" alt="Bambu Studio Support" src="https://github.com/user-attachments/assets/502890ff-32f2-4657-a4e8-06125733f278" />
 
 ### Step 5 
