@@ -19,8 +19,10 @@
     * Add page for how to download LCD files and such and get that working.
 * Organize storage
     * Write on tape and organize the drawers and boxes (Ideally no more boxes)
+          * 1/8 drawers
     * Laser cut better storage boxes (Less flimsy? Idk figure it out)
-    * Add a good sidebar
+          * 1/6 boxes
+    * ~~Add a good sidebar~~
 * Make our Own Website
     * Make our own version of Obsidian so notes are connected and it looks pretty to impress sponsors.
 * Measure pulling force of magnet and pulling force of buoy (buoyancy)
