@@ -3,3 +3,6 @@
 2) Select the student subscription plan
 
 3) Enter your student email and institution information
+
+4) Wait for invitation via email
+
