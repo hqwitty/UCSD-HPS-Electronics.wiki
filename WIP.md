@@ -28,6 +28,13 @@
 ### Schematics:
 * Create a schematic for the LCD box (What software? idk)
 
+### LCD Widget Checklist:
+* Telemetry (position/orientation)
+* Alerts/warnings
+** buoy release, humidity detection in boxes
+* Steering data (angle of control surfaces)
+* Pedal speed/RPM
+
 ### Hannah/LCD:
 * Program LCD display
 * Program in scheduling/alert system
