@@ -6,6 +6,10 @@ We bought the Jituihom HKD-FW24 joystick because it was a relatively cheap and w
 
 After realizing its only a 4 direction joystick(no diagonal movement) we are likely going to return it.
 
+Possible diagonal joystick for sale (50$ however)
+
+[Ruffy Controls] (https://ruffycontrols.com/miniature-thumb-controlled/)
+
 ## Testing:
 
 Attempted testing was showed connecting the top contacts on one side of the joystick registered the joystick being pushed only forward
