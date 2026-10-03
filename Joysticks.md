@@ -37,6 +37,6 @@ Then on this handle right above the hole we can cut out and place a rubber cover
 Then flex sealing said rubber cover on to the handle and box so that it stays on while being waterproof.
 Might work might not I'll probably test while new members are making their own versions of the joysticks
 
-[Rubber Cover] (https://www.homedepot.com/p/Rubber-Cal-EPDM-Rubber-Sheet-1-8-in-Thick-x-12-in-Width-x-12-in-Length-Black-60A-Durometer-31-016-125-012-012/314500664)
-I have Flex Seal at home because shower :(
+[Rubber Cover](https://www.homedepot.com/p/Rubber-Cal-EPDM-Rubber-Sheet-1-8-in-Thick-x-12-in-Width-x-12-in-Length-Black-60A-Durometer-31-016-125-012-012/314500664)
+I have Flex Seal at home because shower issues :(
 
