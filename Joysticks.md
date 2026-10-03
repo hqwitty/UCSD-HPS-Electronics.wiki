@@ -31,11 +31,11 @@ We where able to find the contacts for the other two directions as shown below w
 
 ## Plans for Joystick Builds:
 
-I was thinking of multiple ways to waterproof a joystick but first of all we ensure that the joystick is mostly covered in a 3D printed box
+I was thinking of multiple ways to waterproof a joystick but first of all we ensure that the joystick is mostly covered in a 3D printed box.
 Then we have a small hole for the actual joystick handle.
-Then on this handle right above the hole we can cut out and place a rubber cover over it to close it while keeping flexibility
+Then on this handle right above the hole we can cut out and place a rubber cover over it to close it while keeping flexibility.
 Then flex sealing said rubber cover on to the handle and box so that it stays on while being waterproof.
-Might work might not I'll probably test while new members are making their own versions of the joysticks
+Might work might not I'll probably test while new members are making their own versions of the joysticks.
 
 [Rubber Cover](https://www.homedepot.com/p/Rubber-Cal-EPDM-Rubber-Sheet-1-8-in-Thick-x-12-in-Width-x-12-in-Length-Black-60A-Durometer-31-016-125-012-012/314500664)
 
