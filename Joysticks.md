@@ -9,6 +9,7 @@ After realizing its only a 4 direction joystick(no diagonal movement) we are lik
 Possible diagonal joystick for sale (50$ however)
 
 [Ruffy Controls](https://ruffycontrols.com/miniature-thumb-controlled/)
+<img width="792" height="611" alt="image" src="https://github.com/user-attachments/assets/02bcc4a9-a929-426b-a99d-a25c425ae62e" />
 
 ## Testing:
 
