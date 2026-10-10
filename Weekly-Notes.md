@@ -23,6 +23,12 @@ Things to fix based on pool test:
 - Bring weights that can attach more easily to the box
 - When designing 3d models to attach to the outside of the box, make sure to leave slots to more easily attach the testing weights to the box.
 
+Pooltest 5/10/26 Sunday 12-2pm
+- https://a360.co/41Johjn
+Slide In LCD Assembly
+- Need Arduino, breadboard, 6V Battery, 
+- Anything else (0.2mm tolerance)
+
 05/14/26
 - Realized the joysticks(Jituihom HKD-FW24) can only move in 4 directions, no diagonals. Testing resulted in no output and could not find a data sheet for the device.
 
@@ -35,6 +41,10 @@ Things to fix based on pool test:
 - Electromagnet works with DMB circuit now!
 - Room organization
 - 3D printing guide page added
+
+Pooltest 5/30 Weekend
+- Stronger magnet, no residual magnetism
+- Interior bulkhead coffins for resin
 
 10/03/26
 - Added new members to Github, Fusion (still need to add to Hub)
