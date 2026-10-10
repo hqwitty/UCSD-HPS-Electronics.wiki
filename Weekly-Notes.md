@@ -35,3 +35,14 @@ Things to fix based on pool test:
 - Electromagnet works with DMB circuit now!
 - Room organization
 - 3D printing guide page added
+
+10/03/26
+- Added new members to Github, Fusion (still need to add to Hub)
+- Accounted for hall effect sensors, working 12V battery (6V batteries broken), LCD screen, DMB
+- 4 Direction joysticks (need to be waterproofed):
+https://tinkersphere.com/buttons-switches/1532-heavy-duty-joystick-schneider-electric-xd2pa24cr.html?srsltid=AU7gw4Vh7nyvZeR9zCr7BVrL8t3UYGDzswbe-g-RSXErRJUVjGI0n-Z3TO8
+(crazy expensive) https://africa.rsdelivers.com/product/eaton/178569-m22s-wjs4/eaton-m22-4-axis-joystick-stick-momentary-ip66/2721260
+
+
+10/10/26
+- New members added to Autodesk Fusion
