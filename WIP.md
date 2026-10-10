@@ -1,7 +1,7 @@
 ## Available tasks:
 
 ### Research:
-* Find duplicate ali-express product for Joystick
+* Find duplicate ali-express product for Joystick or look for d-pad alternative (suggested by our driver)
 * Write research notes in [the Bulkhead page](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Bulkhead-Documentation)
 
 ### 3d modeling:
