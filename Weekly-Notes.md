@@ -46,3 +46,7 @@ https://tinkersphere.com/buttons-switches/1532-heavy-duty-joystick-schneider-ele
 
 10/10/26
 - New members added to Autodesk Fusion
+- New member projects: Autodesk CADing and 3D printing + LCD screen code
+- Considered using D-pad instead of joystick
+  - Pros: Michael wants it, easier to waterproof, might be easier to fit/use
+  - Cons: Need fifth button for mode and sixth button for DMB, must be mounted to sub and ergonomic + intuitive, may need button input instead of hall effect sensors
