@@ -14,9 +14,8 @@
 ### Organizing/document keeping
 * Organize github
     * Document springs and dimensions (Just upload a pic of the box)
+    * Document boxes (temporary labels and pictures in the Box section)
     * Add page for Submarine layout
-    * Add page for how to set up your fusion account
-    * Add page for how to download LCD files and such and get that working.
 * Organize storage
     * Write on tape and organize the drawers and boxes (Ideally no more boxes)
       * 1/8 drawers
