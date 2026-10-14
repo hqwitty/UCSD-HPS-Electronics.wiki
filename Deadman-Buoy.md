@@ -19,5 +19,5 @@
 
 <h2>Schematic</h2>
 <img width="593" height="419" alt="Screenshot 2026-05-23 at 11 24 56" src="https://github.com/user-attachments/assets/1a5c4cf0-72d7-410d-b9bc-eeb42de86304" />
-<p> <a hfref="https://github.com/hqwitty/UCSD-HPS-Electronics/blob/main/Circuit-Schematics/Deadman%20buoy%20Schematic.kicad_sch">Deadman Buoy Circuit Schematic</a> </p>
+<p> <a href="https://github.com/hqwitty/UCSD-HPS-Electronics/blob/main/Circuit-Schematics/Deadman%20buoy%20Schematic.kicad_sch">Deadman Buoy Circuit Schematic</a> </p>
 
