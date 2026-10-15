@@ -27,7 +27,7 @@
 * Measure pulling force of magnet and pulling force of buoy (buoyancy)
 
 ### Schematics:
-* Create a schematic for the LCD box (What software? idk)
+* Create a schematic for the LCD box
 
 ### LCD Widget Checklist:
 * Telemetry
@@ -36,7 +36,14 @@
     * buoy release, humidity detection in boxes
 * Steering data
     * angle of control surfaces
-* Pedal speed/RPM
+* Pedal speed/RPM <- Calculate from MPU data
+
+### Wishlist:
+* Soldering iron
+* Wire stripper
+* Maybe 12V battery (We have 2)
+* Tape
+* Scissors
 
 ### Hannah/LCD:
 * Program LCD display
@@ -45,14 +52,11 @@
 * ~~Charging LCD box battery~~
 * ~~CAD New magnet holder for on/off switch~~
 
-### Peter:
-* Joystick testing with magnet
-
-### Luke(i):
+### Luke:
 * Rig testing
 
-### Luke(h):
-* Plotter
+### Jimmy:
+* New DMB switch
 
 ### For fun
 * UCSD electronics website hosted on github
