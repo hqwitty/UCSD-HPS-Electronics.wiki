@@ -1,5 +1,8 @@
 Hobby Fans RC Digital Servo IP67 https://a.co/d/06MLdY6I
 
+Specs
+- Stall torque: 30kg/cm at 6 V
+
 Tested in bucket
  - Left for 3 days, still working
 
