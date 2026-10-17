@@ -28,6 +28,7 @@
 
 ### Schematics:
 * Create a schematic for the LCD box
+* Get new electromagnet to work with DMB circuit
 
 ### LCD Widget Checklist:
 * Telemetry
