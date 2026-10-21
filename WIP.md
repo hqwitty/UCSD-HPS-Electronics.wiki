@@ -35,6 +35,7 @@
     * position/orientation
 * Alerts/warnings
     * buoy release, humidity detection in boxes
+    * Normal UI disappears and alert system turns on
 * Steering data
     * angle of control surfaces
 * Pedal speed/RPM <- Calculate from MPU data
@@ -46,18 +47,14 @@
 * Tape
 * Scissors
 
-### Hannah/LCD:
-* Program LCD display
-* Program in scheduling/alert system
-    * Normal UI disappears and alert system turns on
-* ~~Charging LCD box battery~~
-* ~~CAD New magnet holder for on/off switch~~
-
-### Luke:
-* Rig testing
-
 ### Jimmy:
 * New DMB switch
+
+### Sarahi:
+* LCD Screen
+
+### Patrick:
+* D-Pad Steering and DMB
 
 ### For fun
 * UCSD electronics website hosted on github
