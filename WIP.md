@@ -49,6 +49,7 @@
 
 ### Jimmy:
 * New DMB switch
+* D-Pad Circuit
 
 ### Sarahi:
 * LCD Screen
