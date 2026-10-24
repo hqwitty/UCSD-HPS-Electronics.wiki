@@ -40,6 +40,10 @@
     * angle of control surfaces
 * Pedal speed/RPM <- Calculate from MPU data
 
+### DMB Checklist:
+* CAD new metal disc holder
+* Steal non-rusted disc from DIB
+
 ### Wishlist:
 * Soldering iron
 * Wire stripper
