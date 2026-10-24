@@ -60,3 +60,8 @@ https://tinkersphere.com/buttons-switches/1532-heavy-duty-joystick-schneider-ele
 - Considered using D-pad instead of joystick
   - Pros: Michael wants it, easier to waterproof, might be easier to fit/use
   - Cons: Need fifth button for mode and sixth button for DMB, must be mounted to sub and ergonomic + intuitive, may need button input instead of hall effect sensors
+
+10/17/26
+- (Mostly) had people download LCD code
+- Printed d-pad prototype
+- 
