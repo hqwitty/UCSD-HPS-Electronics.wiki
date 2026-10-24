@@ -50,6 +50,7 @@
 * Maybe 12V battery (We have 2)
 * Tape
 * Scissors
+* Servo for good torque
 
 ### Jimmy:
 * New DMB switch
