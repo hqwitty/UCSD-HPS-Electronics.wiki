@@ -65,3 +65,9 @@ https://tinkersphere.com/buttons-switches/1532-heavy-duty-joystick-schneider-ele
 - (Mostly) had people download LCD code
 - Printed d-pad prototype
 - 
+
+10/24/26
+- Bambu printer in FAH doesn't work, need new thumb drive
+- Got DMB working with 12V and new electromagnet
+     - Left magnet on for 15 mins to test for residue
+- CADed 
