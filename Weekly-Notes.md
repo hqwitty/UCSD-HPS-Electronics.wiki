@@ -62,7 +62,7 @@ https://tinkersphere.com/buttons-switches/1532-heavy-duty-joystick-schneider-ele
   - Cons: Need fifth button for mode and sixth button for DMB, must be mounted to sub and ergonomic + intuitive, may need button input instead of hall effect sensors
 
 10/17/26
-- (Mostly) had people download LCD code
+- (Mostly) had people download LCD code, setup fusion
 - Printed d-pad prototype
 - 
 
@@ -70,4 +70,4 @@ https://tinkersphere.com/buttons-switches/1532-heavy-duty-joystick-schneider-ele
 - Bambu printer in FAH doesn't work, need new thumb drive
 - Got DMB working with 12V and new electromagnet
      - Left magnet on for 15 mins to test for residue
-- CADed 
+- CADed bigger holes for joystick (now works with heat inserts)
