@@ -71,3 +71,7 @@ https://tinkersphere.com/buttons-switches/1532-heavy-duty-joystick-schneider-ele
 - Got DMB working with 12V and new electromagnet
      - Left magnet on for 15 mins to test for residue
 - CADed bigger holes for joystick (now works with heat inserts)
+
+10/28/26
+- DMB has been disappeared :(
+- Got rubber sheet, probably needs to be thinned by half
