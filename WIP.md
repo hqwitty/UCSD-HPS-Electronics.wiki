@@ -9,7 +9,6 @@
     * Location of battery
     * Arduino + Breadboard
     * Bulkheads into box (3?)
-* ~~wire connection coffins (Also update github about this, see hall effect sensor waterproofing) (done but needs to be epoxied)~~
 
 ### Organizing/document keeping
 * Organize github
@@ -38,7 +37,7 @@
     * Normal UI disappears and alert system turns on
 * Steering data
     * angle of control surfaces
-* Pedal speed/RPM <- Calculate from MPU data
+* ~~~Pedal speed/RPM <- Calculate from MPU data~~~ We are not doing this
 
 ### Steering Checklist:
 * Test different waterproofing methods
