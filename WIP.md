@@ -41,8 +41,10 @@
 
 ### Steering Checklist:
 * Test different waterproofing methods
-     * Epoxy flooded holders for buttons
-* D Pad circuitry
+     * CAD Epoxy flooded holders for buttons
+     * Halve rubber + test as cover at depth
+* Fix joystick case
+* D-Pad circuitry
 
 ### DMB Checklist:
 * CAD new metal disc holder
