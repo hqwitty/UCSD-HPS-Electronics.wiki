@@ -47,8 +47,7 @@
 ### Missing Items >:(:
 * Wrench
 * Alligator clips
-* DEADMAN BUOY
-* 
+* Tape
 
 ### Wishlist:
 * Soldering iron
