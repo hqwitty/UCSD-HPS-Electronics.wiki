@@ -40,6 +40,11 @@
     * angle of control surfaces
 * Pedal speed/RPM <- Calculate from MPU data
 
+### Steering Checklist:
+* Test different waterproofing methods
+     * Epoxy flooded holders for buttons
+* Circuitry
+
 ### DMB Checklist:
 * CAD new metal disc holder
 * Steal non-rusted disc from DIB
