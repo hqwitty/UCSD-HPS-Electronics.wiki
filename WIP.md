@@ -43,7 +43,7 @@
 ### Steering Checklist:
 * Test different waterproofing methods
      * Epoxy flooded holders for buttons
-* Circuitry
+* D-Pad Circuitry
 
 ### DMB Checklist:
 * CAD new metal disc holder
