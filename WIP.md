@@ -44,6 +44,12 @@
 * CAD new metal disc holder
 * Steal non-rusted disc from DIB
 
+### Missing Items >:(:
+* Wrench
+* Alligator clips
+* DEADMAN BUOY
+* 
+
 ### Wishlist:
 * Soldering iron
 * Wire stripper
