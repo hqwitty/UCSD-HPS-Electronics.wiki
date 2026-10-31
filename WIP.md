@@ -37,7 +37,7 @@
     * Normal UI disappears and alert system turns on
 * Steering data
     * angle of control surfaces
-* ~~~Pedal speed/RPM <- Calculate from MPU data~~~ We are not doing this
+* ~~Pedal speed/RPM <- Calculate from MPU data~~ We are not doing this
 
 ### Steering Checklist:
 * Test different waterproofing methods
