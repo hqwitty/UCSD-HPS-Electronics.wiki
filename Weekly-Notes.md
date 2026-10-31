@@ -79,3 +79,6 @@ https://tinkersphere.com/buttons-switches/1532-heavy-duty-joystick-schneider-ele
 10/31/26
 - DMB has been found! :)
 - Testing DMB for 30 mins
+- Maybe just buy waterproof button?
+       - (More expensive rubber button) [https://www.amazon.com/Momentary-Button-Switch-Waterproof-Stainless/dp/B0C891MN8F/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.4MrPbjRPUUGKek4S6BmY25cKNXkXkqoCa5ksqtYrVydf35x7BYmIvieYMrbopZ6-D7W9Sovm--NAZfheQmFufJpoD6xjHjwK8D9H0sOx85c9AnonVfAPOxjJOL2xGNzRXLWSDdCtkiX-stGcFe1KJJJiAFY3ZWEeCoLDzKcAY7xA6c9xy2XcZpy3m3PrdJfAMna6_ClKh-u8Lj4032HPGcO3JtMVAPitVOHdxjdziRA.zuE-awXSMHxb8kflSlkH_CzDWZ-FdlAdp2TiJrPy264&dib_tag=se&keywords=ip68+momentary+switch&qid=1793471873&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1]
+       - (Cheaper metal button) [https://www.amazon.com/Gebildet-Momentary-Waterproof-Suitable-Mounting/dp/B0FXX4MMQF/ref=sr_1_6?dib=eyJ2IjoiMSJ9.4MrPbjRPUUGKek4S6BmY25cKNXkXkqoCa5ksqtYrVydf35x7BYmIvieYMrbopZ6-D7W9Sovm--NAZfheQmFufJpoD6xjHjwK8D9H0sOx85c9AnonVfAPOxjJOL2xGNzRXLWSDdCtkiX-stGcFe1KJJJiAFY3ZWEeCoLDzKcAY7xA6c9xy2XcZpy3m3PrdJfAMna6_ClKh-u8Lj4032HPGcO3JtMVAPitVOHdxjdziRA.zuE-awXSMHxb8kflSlkH_CzDWZ-FdlAdp2TiJrPy264&dib_tag=se&keywords=ip68+momentary+switch&qid=1793471873&sr=8-6]
