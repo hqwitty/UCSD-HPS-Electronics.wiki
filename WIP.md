@@ -2,6 +2,7 @@
 
 ### Research:
 * Find duplicate ali-express product for Joystick or look for d-pad alternative (suggested by our driver)
+     * IP68 Waterproof buttons
 * Write research notes in [the Bulkhead page](https://github.com/kento-bushey/UCSD-HPS-Electronics/wiki/Bulkhead-Documentation)
 
 ### 3d modeling:
