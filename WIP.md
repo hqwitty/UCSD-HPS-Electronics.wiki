@@ -46,6 +46,7 @@
      * Halve rubber + test as cover at depth
 * Fix joystick case
 * D-Pad circuitry
+      * Look into hollowing bulkheads for custom cable with more wires or button matrix
 
 ### DMB Checklist:
 * CAD new metal disc holder
