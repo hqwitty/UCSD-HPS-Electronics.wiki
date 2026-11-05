@@ -11,6 +11,7 @@
 * [[Batteries]]
 * [[Boxes]]
 * [[Bulkhead Documentation]]
+* [[D-Pad]]
 * [[Deadman Buoy]]
 * [[Electromagnet]]
 * [[Hall Effect Sensor]]
