@@ -85,3 +85,8 @@ https://tinkersphere.com/buttons-switches/1532-heavy-duty-joystick-schneider-ele
 
 - [Cheaper metal button](https://www.amazon.com/Gebildet-Momentary-Waterproof-Suitable-Mounting/dp/B0FXX4MMQF/ref=sr_1_6?dib=eyJ2IjoiMSJ9.4MrPbjRPUUGKek4S6BmY25cKNXkXkqoCa5ksqtYrVydf35x7BYmIvieYMrbopZ6-D7W9Sovm--NAZfheQmFufJpoD6xjHjwK8D9H0sOx85c9AnonVfAPOxjJOL2xGNzRXLWSDdCtkiX-stGcFe1KJJJiAFY3ZWEeCoLDzKcAY7xA6c9xy2XcZpy3m3PrdJfAMna6_ClKh-u8Lj4032HPGcO3JtMVAPitVOHdxjdziRA.zuE-awXSMHxb8kflSlkH_CzDWZ-FdlAdp2TiJrPy264&dib_tag=se&keywords=ip68+momentary+switch&qid=1793471873&sr=8-6)
 - Removed heat inserts from joystick print and tried drilling into it to widen holes :(
+
+10/4/26
+- New 3D printed holder for stronger electromag
+       - Works with 9V battery and new steel discs, tested with 10 papers between to match thickness of epoxy and had decent strength
+- Work on circuits for button matrix
