@@ -1,4 +1,4 @@
-<img width="880" height="160" alt="Example Button Matrix Diagram" src="https://github.com/user-attachments/assets/73b34c08-bb8e-4418-a13d-03521cb2dde2" />
+<img width="880" height="860" alt="Example Button Matrix Diagram" src="https://github.com/user-attachments/assets/73b34c08-bb8e-4418-a13d-03521cb2dde2" />
 " />
 Example of Button Matrix
      *Goal is to minimize wires for D-pad to 6 (one waterproof cable)
