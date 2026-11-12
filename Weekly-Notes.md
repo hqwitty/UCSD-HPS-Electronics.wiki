@@ -93,6 +93,6 @@ https://tinkersphere.com/buttons-switches/1532-heavy-duty-joystick-schneider-ele
 
 11/7/26
 - Workshopped DMB manual system w/ steering
-        - Current plan: Have string of manual system attached to DMB and EM magnet switch, if manual system goes off then battery turns off and is released, if electronic system goes off then battery turns off but DMB is held down by string, if manual and electronic system goes off buoy releases
-        - Gives Michael a free hand potentially
+    - Current plan: Have string of manual system attached to DMB and EM magnet switch, if manual system goes off then battery turns off and is released, if electronic system goes off then battery turns off but DMB is held down by string, if manual and electronic system goes off buoy releases
+    - Gives Michael a free hand potentially
 - Need to make CAD for D-Pad
