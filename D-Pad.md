@@ -1,4 +1,3 @@
-<img width="244" height="211" alt="Button Matrix Example" src="
 <img width="2880" height="2160" alt="Example Button Matrix Diagram" src="https://github.com/user-attachments/assets/73b34c08-bb8e-4418-a13d-03521cb2dde2" />
 " />
 Example of Button Matrix
