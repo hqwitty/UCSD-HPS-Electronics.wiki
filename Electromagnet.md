@@ -19,7 +19,9 @@
 
 ***
 
-## ____ Electromagnet Testing
+## Larger Electromagnet Dimensions
+
+## Larger Electromagnet Testing
 
 <img width="947" height="1001" alt="image" src="https://github.com/user-attachments/assets/35f1007b-92c5-499e-86dc-c8ec87218acd" />
 
