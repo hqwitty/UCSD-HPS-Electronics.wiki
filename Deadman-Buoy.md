@@ -23,7 +23,7 @@
 
 <h2>Deadman Buoy Dimensions<h2>
 <p>
-110 mm total width  
+110 mm total width\
 73 mm width of extension  
 143 mm length (long part body)  
 119 mm length (short part body)  
