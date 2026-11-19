@@ -7,4 +7,5 @@ Example of Button Matrix
 Schematic of potential 5 button 1 hall effect system using 2 cables
 
 <img width="715" height="820" alt="3D Printed D-Pad and DMB Handle Test" src="https://github.com/user-attachments/assets/822f3cee-4b21-4ac4-8ef2-7f6bf9eb1d01" />
+
 3D Printed D-Pad and DMB Prototype
