@@ -9,7 +9,7 @@
 - Uses 2 cables and 5 different resistors for detecting button number
 
 ### 3D Printed D-Pad and DMB Prototype
-<img width="400" height="600" alt="3D Printed D-Pad and DMB Handle Test" src="https://github.com/user-attachments/assets/822f3cee-4b21-4ac4-8ef2-7f6bf9eb1d01" />
+<img width="460" height="600" alt="3D Printed D-Pad and DMB Handle Test" src="https://github.com/user-attachments/assets/822f3cee-4b21-4ac4-8ef2-7f6bf9eb1d01" />
 
 - Final needs holes for buttons, working DMB, smaller
 
