@@ -100,3 +100,9 @@ https://tinkersphere.com/buttons-switches/1532-heavy-duty-joystick-schneider-ele
 11/11/26
 - 5 waterproof buttons tested, send input to Arduino UNO correctly
 - CADed holder for new metal discs on DMB
+
+11/22/26
+- Full d-pad/dmb system tested without buttons + works
+- Planned d-pad layout, still needs to be CADed
+- Plan to try waterproof epoxying PCB, may be safer than using messy wires
+- Need to add head inserts to DMB clamp + redesign for keeping buoy inside hull
